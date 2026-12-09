@@ -510,7 +510,6 @@ html{scroll-behavior:auto}
   .f-bot{align-items:flex-start}
   .ft-end{flex-direction:row;justify-content:space-between;align-items:center;width:100%}
 }
-@media (max-width:980px){ .rsvly-widget{display:none!important} }
 @media (max-width:980px){ .hero .wrap{padding-bottom:calc(84px + env(safe-area-inset-bottom))} }
 
 /* Handy-Menue ruhiger: kleinere Schrift, keine Unterzeilen */
@@ -723,3 +722,30 @@ html.pre-dark .nav{background:#30385A;color:#fff}
 /* Start: Inhalt erst zeigen, wenn die Anfangszustände gesetzt sind, damit beim Laden nichts aufblitzt */
 html.no-tr *,html.no-tr *::before,html.no-tr *::after{transition:none!important}
 html.js-boot main,html.js-boot footer{visibility:hidden}
+
+/* Fotoband so hoch wie der sichtbare Bereich unter der Navigation; Hero am Handy aufgeraeumt; untere Leiste entfernt */
+:root{--navh:88px}
+@media (max-width:980px){ :root{--navh:72px} }
+.reveal{height:calc(100vh - var(--navh));height:calc(100svh - var(--navh))}
+.reveal .bg,.reveal .bg picture{top:var(--navh)}
+.reveal .cap{position:absolute;inset:0;top:0;height:auto}
+.reveal h2{font-size:clamp(42px,6.6vw,108px);line-height:.98;letter-spacing:-.03em}
+@media (max-width:980px){
+  .hero .wrap{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+  footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+}
+@media (max-width:600px){
+  .hero img{object-position:50% 0}
+  .hero::after{background:linear-gradient(180deg,rgba(24,29,50,.5) 0,rgba(24,29,50,0) 20%,rgba(24,29,50,0) 50%,rgba(20,24,44,.86) 74%,rgba(20,24,44,.96) 100%)}
+  .hero .wrap{justify-items:start;text-align:left;gap:12px}
+  .hero h1{font-size:clamp(30px,8.6vw,38px)}
+  .hero p{font-size:15px;line-height:1.5;margin:0;max-width:36ch}
+  .hero .btns{justify-content:flex-start;margin-top:20px;gap:10px;flex-wrap:nowrap}
+  .hero .btns .btn{flex:0 1 auto;min-height:46px;padding:0 22px}
+}
+/* Reservly-Button am Handy: im Hero und bei offenem Menue ausgeblendet, danach weich eingeblendet */
+@media (max-width:980px){
+  .rsvly-widget{transition:opacity .3s ease!important}
+  body.at-hero .rsvly-widget,body.menu-open .rsvly-widget{opacity:0!important;pointer-events:none!important}
+  footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+}

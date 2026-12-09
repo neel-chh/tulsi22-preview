@@ -217,7 +217,8 @@ document.documentElement.classList.add('no-tr');
       const r = rv.getBoundingClientRect(), h = innerHeight;
       if (r.bottom < -100 || r.top > h + 100) return;
       const cl = v => Math.min(1, Math.max(0, v));
-      const p = Math.min(cl((h - r.top) / h), cl(r.bottom / h));
+      const nh = (document.getElementById('nav') || {offsetHeight:0}).offsetHeight, vh = Math.max(1, h - nh);
+      const p = Math.min(cl((h - r.top) / vh), cl((r.bottom - nh) / vh));
       const e = p * p * p * (p * (6 * p - 15) + 10);
       rv.style.setProperty('--dk', (0.62 * e).toFixed(3));
     };
@@ -300,6 +301,15 @@ document.documentElement.classList.add('no-tr');
   }
 }
 
+/* Handy: Statusleiste passt sich an, Reservly-Button erst nach dem Hero */
+{
+  const nav = document.getElementById('nav'), hero = document.querySelector('.hero'), tc = document.querySelector('meta[name="theme-color"]');
+  const upd = () => { if (tc) tc.content = !nav.classList.contains('solid') ? '#494144' : document.body.classList.contains('dark') ? '#30385A' : '#F4EEE3'; };
+  new MutationObserver(upd).observe(nav, {attributes:true, attributeFilter:['class']});
+  new MutationObserver(upd).observe(document.body, {attributes:true, attributeFilter:['class']});
+  upd();
+  if (hero) new IntersectionObserver(([e]) => document.body.classList.toggle('at-hero', e.isIntersecting), {threshold:.15}).observe(hero);
+}
 /* Start: Anfangszustände ohne Übergang setzen, erst danach sichtbar machen und animieren */
 void document.body.offsetHeight;
 document.documentElement.classList.remove('no-tr', 'js-boot');
