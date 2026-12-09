@@ -50,9 +50,12 @@ document.documentElement.classList.add('no-tr');
   const nav = document.getElementById('nav');
   const hero = document.querySelector('.hero');
   // Jeder Abschnitt meldet sich, auch wenn man per Link über den Abend springt
-  const setDark = () => { const dk = document.body.classList.toggle('dark', sec.getBoundingClientRect().top < innerHeight * 0.45); try { sessionStorage.setItem('t22dark', dk ? '1' : '0'); } catch (e) {} };
+  const setDark = () => { const dk = document.body.classList.toggle('dark', sec.getBoundingClientRect().top <= innerHeight + 2); try { sessionStorage.setItem('t22dark', dk ? '1' : '0'); } catch (e) {} };
   const darkIO = new IntersectionObserver(setDark, {threshold:[0, .25, .5, .75, 1]});
   document.querySelectorAll('main > section, footer').forEach(el => darkIO.observe(el));
+  let dkT = false;
+  addEventListener('scroll', () => { if (!dkT) { dkT = true; requestAnimationFrame(() => { dkT = false; setDark(); }); } }, {passive:true});
+  addEventListener('resize', setDark);
   setDark();
   new IntersectionObserver(([e]) => nav.classList.toggle('solid', !e.isIntersecting), {rootMargin:'-90px 0px 0px 0px'}).observe(hero);
 
