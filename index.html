@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500&family=Martel+Sans:wght@400;600&display=swap" rel="stylesheet">
-<script>(function(){var h=document.documentElement;h.classList.add('js-boot');setTimeout(function(){h.classList.remove('js-boot','no-tr')},2500);try{var n=performance.getEntriesByType('navigation')[0];if(n&&(n.type==='reload'||n.type==='back_forward')){var d=document.documentElement;d.classList.add('boot');if(sessionStorage.getItem('t22dark')==='1')d.classList.add('pre-dark');}}catch(e){}})()</script>
+<script>(function(){var h=document.documentElement;h.classList.add('js-boot');setTimeout(function(){h.classList.remove('js-boot','no-tr')},2500);try{var n=performance.getEntriesByType('navigation')[0];if(n&&(n.type==='reload'||n.type==='back_forward')){var d=document.documentElement;d.classList.add('boot');if(sessionStorage.getItem('t22dark')==='1')d.classList.add('pre-dark');}else if(/^#(speisekarte|feiern|reservieren|standort)$/.test(location.hash)){document.documentElement.classList.add('boot','pre-dark');}}catch(e){}})()</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
