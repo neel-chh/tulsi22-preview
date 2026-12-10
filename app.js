@@ -336,6 +336,25 @@ document.documentElement.classList.add('no-tr');
   chk();
 }
 
+/* Ueber uns: Leitsatz waechst beim Scrollen */
+{
+  const st = document.querySelector('.ab-statement'), bx = document.querySelector('.ab-intro');
+  if (st && bx && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let tk = false;
+    const zoom = () => {
+      tk = false;
+      const r = bx.getBoundingClientRect(), h = innerHeight;
+      if (r.bottom < -200 || r.top > h + 200) return;
+      const t = Math.min(1, Math.max(0, (h - r.top) / (h + r.height)));
+      const a = innerWidth > 600 ? .78 : .88, b = innerWidth > 600 ? 1.14 : 1.05;
+      st.style.setProperty('--z', (a + (b - a) * t).toFixed(4));
+    };
+    addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(zoom); } }, {passive:true});
+    addEventListener('resize', zoom);
+    zoom();
+  }
+}
+
 /* Start: Anfangszustände ohne Übergang setzen, erst danach sichtbar machen und animieren */
 void document.body.offsetHeight;
 document.documentElement.classList.remove('no-tr', 'js-boot');
