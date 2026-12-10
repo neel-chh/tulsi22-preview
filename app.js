@@ -35,7 +35,7 @@ document.documentElement.classList.add('no-tr');
       spd += (tgt - spd) * Math.min(1, dt / 350);
       rows.forEach(r => {
         if (!stopped) r.x += dt * spd * mob;
-        const third = r.el.scrollWidth / 3;
+        const third = (r.el.scrollWidth + (parseFloat(getComputedStyle(r.el).columnGap) || 0)) / 3;
         let off = r.x % third;
         const tx = r.dir < 0 ? -off : -third + off;
         r.el.style.transform = `translate3d(${tx}px,0,0)`;
