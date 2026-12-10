@@ -313,6 +313,29 @@ document.documentElement.classList.add('no-tr');
   upd();
   if (hero) new IntersectionObserver(([e]) => document.body.classList.toggle('at-hero', e.isIntersecting), {threshold:.15}).observe(hero);
 }
+/* Reservierungsformular gleitet ein, sobald es geladen und im Bild ist */
+{
+  const rv = document.querySelector('.rv-embed');
+  if (rv) {
+    const fr = rv.querySelector('iframe');
+    let seen = false, ld = !fr;
+    const go = () => { if (seen && ld) rv.classList.add('in'); };
+    if (fr) { fr.addEventListener('load', () => { ld = true; go(); }); setTimeout(() => { ld = true; go(); }, 1200); }
+    new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { seen = true; o.disconnect(); go(); } }, {threshold:.12}).observe(rv);
+  }
+}
+
+/* Reservly-Button erst zeigen, wenn er an seinem Platz rechts sitzt */
+{
+  const h = document.documentElement, t0 = performance.now();
+  const chk = () => {
+    const w = document.querySelector('.rsvly-widget');
+    if (w) { const r = w.getBoundingClientRect(); if (r.width > 0 && r.left + r.width / 2 > innerWidth / 2) { setTimeout(() => h.classList.add('rw-ready'), 200); return; } }
+    if (performance.now() - t0 > 15000) h.classList.add('rw-ready'); else setTimeout(chk, 120);
+  };
+  chk();
+}
+
 /* Start: Anfangszustände ohne Übergang setzen, erst danach sichtbar machen und animieren */
 void document.body.offsetHeight;
 document.documentElement.classList.remove('no-tr', 'js-boot');

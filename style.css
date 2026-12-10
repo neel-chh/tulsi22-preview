@@ -749,3 +749,34 @@ html.js-boot main,html.js-boot footer{visibility:hidden}
   body.at-hero .rsvly-widget,body.menu-open .rsvly-widget{opacity:0!important;pointer-events:none!important}
   footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 }
+
+/* Feinschliff: Buttons mit immer lesbarem Hover, Sprachmenue als Feld, Formular gleitet ein, Reservly-Button ohne Sprung, Rechtstexte */
+.btn{border-width:1.5px}
+.btn.line:hover{background:var(--safran);border-color:var(--safran);color:var(--navy)}
+.btn.line:hover span{color:var(--navy)}
+.btn.fill:hover{background:var(--navy);border-color:var(--navy);color:var(--creme)}
+body.dark .btn.fill:hover,.on-dark .btn.fill:hover,.hero .btn.fill:hover,.nav:not(.solid) .btn.fill:hover,footer .btn.fill:hover{background:var(--creme);border-color:var(--creme);color:var(--navy)}
+.ev-btn .btn{min-height:48px;padding:0 30px;font-size:var(--t-s);letter-spacing:.01em;text-transform:none}
+.lang.dd .dd-list{top:calc(100% + 10px);right:-10px;align-items:stretch;gap:2px;min-width:150px;padding:6px;background:var(--creme);color:var(--ink);border:1px solid rgba(23,28,39,.16);border-radius:var(--rb);opacity:0;translate:0 -6px;visibility:hidden;transition:opacity .25s ease,translate .25s ease,visibility 0s .25s}
+.lang.dd.open .dd-list{opacity:1;translate:0 0;visibility:visible;transition-delay:0s}
+body.dark .lang.dd .dd-list{background:var(--navy2);color:#fff;border-color:rgba(255,255,255,.18)}
+.lang.dd .dd-list button,.lang.dd.open .dd-list button{opacity:1;translate:none;transition:background .2s;transition-delay:0s;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:10px 12px;border-radius:8px;font-size:var(--t-s);text-align:left;text-decoration:none}
+.lang.dd .dd-list button:hover{background:rgba(23,28,39,.07)}
+body.dark .lang.dd .dd-list button:hover{background:rgba(255,255,255,.1)}
+.lang.dd .dd-list button[aria-pressed=true]::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--safran)}
+.anim .rv-embed{transition:opacity .9s ease,translate .9s cubic-bezier(.22,1,.36,1)}
+.anim .rv-embed:not(.in){opacity:0;translate:0 36px}
+html:not(.rw-ready) .rsvly-widget{opacity:0!important;pointer-events:none!important}
+.rsvly-widget{transition:opacity .35s ease!important}
+.legal-nav{position:static;background:var(--creme);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.legal-nav .wrap{display:flex;justify-content:space-between;align-items:center}
+.legal{max-width:760px;margin:0 auto;padding:clamp(48px,6vw,88px) var(--pad) clamp(64px,8vw,112px)}
+.legal h1{font-size:clamp(34px,4vw,52px);margin-bottom:36px}
+.legal h2{font-size:var(--t-l);margin:36px 0 10px;letter-spacing:0}
+.legal p{margin:0 0 12px}
+.legal ul{margin:0 0 12px;padding-left:20px}
+.legal .ph{margin-right:6px}
+.legal a{color:inherit}
+.legal-foot{background:var(--navy);color:#fff;padding:28px 0;font-size:var(--t-s)}
+.legal-foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.legal-foot a{color:#fff;text-decoration:none;margin-right:22px}
