@@ -346,7 +346,7 @@ document.documentElement.classList.add('no-tr');
       const r = bx.getBoundingClientRect(), h = innerHeight;
       if (r.bottom < -200 || r.top > h + 200) return;
       const t = Math.min(1, Math.max(0, (h - r.top) / (h + r.height)));
-      const a = innerWidth > 600 ? .78 : .88, b = innerWidth > 600 ? 1.14 : 1.05;
+      const a = innerWidth > 600 ? .78 : .88, b = Math.min(innerWidth > 600 ? 1.08 : 1.05, (innerWidth - 32) / st.offsetWidth);
       st.style.setProperty('--z', (a + (b - a) * t).toFixed(4));
     };
     addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(zoom); } }, {passive:true});
