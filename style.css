@@ -805,3 +805,30 @@ html.pre-solid .nav{background:var(--creme);color:var(--ink);box-shadow:0 1px 0 
 .ab-split>div:last-child .lead{margin-inline:auto}
 .about h2{margin-bottom:22px}
 @media (max-width:980px){ .ab-collage{max-width:none;gap:8px} .ab-collage img,.ab-collage .c1,.ab-collage .c2,.ab-collage .c3{border-radius:12px} }
+
+/* Ueber uns v3: Tulsi farbig, Textblock waechst mit, Name und Tulsi 9 getrennt nebeneinander; Hero-Text blendet unter der Navigation aus */
+.ab-statement .tu{color:#8A6A45}
+.ab-text{scale:var(--z,1);transform-origin:50% 50%;will-change:scale}
+.ab-name{max-width:880px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px);text-align:left;align-items:start}
+.ab-name p{margin:0 0 10px;max-width:none}
+.ab-name .lu-kw{margin-bottom:14px}
+.ab-name a{color:inherit;text-underline-offset:4px}
+@media (max-width:700px){ .ab-name{grid-template-columns:minmax(0,1fr);text-align:center} }
+.hero .wrap{-webkit-mask-image:linear-gradient(180deg,transparent 0,transparent calc(var(--hm,-999px) - 6px),#000 calc(var(--hm,-999px) + 70px));mask-image:linear-gradient(180deg,transparent 0,transparent calc(var(--hm,-999px) - 6px),#000 calc(var(--hm,-999px) + 70px))}
+
+/* Leitsatz kleiner und am Desktop in zwei Zeilen */
+.ab-statement{font-size:clamp(21px,2.9vw,44px)}
+@media (min-width:701px){ .ab-statement{white-space:nowrap} }
+
+/* Fotoreihe Ueber uns: mittleres Foto oben, die aeusseren tiefer, damit unter dem Leitsatz keine Luecke bleibt */
+.ab-collage .c1{margin-top:0}
+.ab-collage .c2,.ab-collage .c3{margin-top:clamp(28px,5vw,72px)}
+
+/* Ueber uns: Fotos links, Text rechts daneben (ab 981px), darunter gestapelt wie bisher */
+@media (min-width:981px){
+  .ab-split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,5vw,80px);align-items:center}
+  .ab-collage{max-width:none;margin:0;gap:14px}
+  .ab-split>div:last-child{max-width:none;margin:0;text-align:left}
+  .ab-split>div:last-child .lead{margin-inline:0}
+  .ab-text{transform-origin:0 50%}
+}

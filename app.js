@@ -336,23 +336,29 @@ document.documentElement.classList.add('no-tr');
   chk();
 }
 
-/* Ueber uns: Leitsatz waechst beim Scrollen */
+/* Ueber uns: Leitsatz und Textblock wachsen beim Hereinscrollen und bleiben ab der Bildschirmmitte stehen; Hero-Text blendet unter der Navigation aus */
 {
-  const st = document.querySelector('.ab-statement'), bx = document.querySelector('.ab-intro');
-  if (st && bx && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let tk = false;
-    const zoom = () => {
-      tk = false;
-      const r = bx.getBoundingClientRect(), h = innerHeight;
-      if (r.bottom < -200 || r.top > h + 200) return;
-      const t = Math.min(1, Math.max(0, (h - r.top) / (h + r.height)));
-      const a = innerWidth > 600 ? .78 : .88, b = Math.min(innerWidth > 600 ? 1.08 : 1.05, (innerWidth - 32) / st.offsetWidth);
-      st.style.setProperty('--z', (a + (b - a) * t).toFixed(4));
-    };
-    addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(zoom); } }, {passive:true});
-    addEventListener('resize', zoom);
-    zoom();
-  }
+  const st = document.querySelector('.ab-statement'), tx = document.querySelector('.ab-text');
+  const hw = document.querySelector('.hero .wrap'), nv = document.getElementById('nav');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = still ? [] : [[st, .78, .88, 1.08, 1.05], [tx, .86, .92, 1, 1]].filter(i => i[0]);
+  let tk = false;
+  const zoom = () => {
+    tk = false;
+    const h = innerHeight, wide = innerWidth > 600;
+    items.forEach(([el, a1, a2, b1, b2]) => {
+      const r = el.getBoundingClientRect(), H = el.offsetHeight, c = r.top + r.height / 2;
+      if (c < -H || c > h + H * 2) return;
+      const t = Math.min(1, Math.max(0, (h + H / 2 - c) / (h / 2 + H / 2)));
+      const e = 1 - (1 - t) * (1 - t);
+      const a = wide ? a1 : a2, b = Math.min(wide ? b1 : b2, (innerWidth - 32) / el.offsetWidth);
+      el.style.setProperty('--z', (a + (b - a) * e).toFixed(4));
+    });
+    if (hw && nv) { const r = hw.getBoundingClientRect(); hw.style.setProperty('--hm', (nv.offsetHeight - r.top).toFixed(1) + 'px'); }
+  };
+  addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(zoom); } }, {passive:true});
+  addEventListener('resize', zoom);
+  zoom();
 }
 
 /* Start: Anfangszustände ohne Übergang setzen, erst danach sichtbar machen und animieren */
