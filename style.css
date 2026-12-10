@@ -788,3 +788,6 @@ html:not(.rw-ready) .rsvly-widget{opacity:0!important;pointer-events:none!import
 
 /* Ankunft per Link im hellen Teil: Navigation sofort hell mit dunkler Schrift */
 html.pre-solid .nav{background:var(--creme);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+
+/* Handy: zwei Fotos pro Zeile in den Fotoreihen */
+@media (max-width:980px){ .rows{--tw:46vw} }
