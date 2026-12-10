@@ -832,3 +832,9 @@ html.pre-solid .nav{background:var(--creme);color:var(--ink);box-shadow:0 1px 0 
   .ab-split>div:last-child .lead{margin-inline:0}
   .ab-text{transform-origin:0 50%}
 }
+
+/* Ueber uns: Fotos groesser, die Fotoreihe darf links ueber den Satzspiegel hinaus */
+@media (min-width:981px){
+  .ab-split{grid-template-columns:minmax(0,5fr) minmax(0,3fr);gap:clamp(32px,4vw,64px)}
+  .ab-collage{--bl:clamp(0px,(100vw - 1180px) / 2,110px);margin-left:calc(-1 * var(--bl));width:calc(100% + var(--bl))}
+}
