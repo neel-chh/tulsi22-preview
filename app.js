@@ -298,7 +298,7 @@ document.documentElement.classList.add('no-tr');
   const d = document.documentElement;
   if (d.classList.contains('boot')) {
     let done = false;
-    const end = () => { if (done) return; done = true; requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => d.classList.remove('boot', 'pre-dark'), 250))); };
+    const end = () => { if (done) return; done = true; requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => d.classList.remove('boot', 'pre-dark', 'pre-solid'), 250))); };
     if (document.readyState === 'complete') end(); else addEventListener('load', end);
     setTimeout(end, 1500);
   }

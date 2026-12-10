@@ -785,3 +785,6 @@ html:not(.rw-ready) .rsvly-widget{opacity:0!important;pointer-events:none!import
 .legal{padding-top:calc(var(--navh) + clamp(40px,5vw,72px));animation:lgin 1.1s cubic-bezier(.22,1,.36,1) both}
 @keyframes lgin{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){ .legal{animation:none} }
+
+/* Ankunft per Link im hellen Teil: Navigation sofort hell mit dunkler Schrift */
+html.pre-solid .nav{background:var(--creme);color:var(--ink);box-shadow:0 1px 0 var(--line)}
