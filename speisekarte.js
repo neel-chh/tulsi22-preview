@@ -53,6 +53,35 @@
   const fromHash = () => { const k = data.kategorien.findIndex(c => '#' + c.id === location.hash); return k < 0 ? 0 : k; };
   addEventListener('hashchange', () => { if (data && fromHash() !== cur) show(fromHash(), { instant: true }); });
 
+  // Laufende Bildreihen wie auf der Startseite
+  const row1 = document.getElementById('row1'), row2 = document.getElementById('row2');
+  if (row1 && row2) {
+    const put = (el, list) => { const h = list.map(k => `<span class="tl"><img src="../img/r${k}.jpg" alt="" loading="lazy"></span>`).join(''); el.innerHTML = h + h + h; };
+    put(row1, ['4476', '4585', '5135', '4867', '4558', '4784', '4712']);
+    put(row2, ['5086', '4696', '4754', '5049', '4742', '4588', '5009']);
+    const rows = [{ el: row1, dir: -1, x: 0 }, { el: row2, dir: 1, x: 0 }], rw = row1.parentElement;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let last = performance.now(), spd = .11, tgt = .11;
+    rw.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') tgt = .078; });
+    rw.addEventListener('pointerleave', () => { tgt = .11; });
+    const tick = now => {
+      const dt = Math.min(64, now - last); last = now;
+      const rect = rw.getBoundingClientRect();
+      if (rect.bottom > 0 && rect.top < innerHeight) {
+        const mob = innerWidth < 700 ? .5 : 1;
+        spd += (tgt - spd) * Math.min(1, dt / 350);
+        rows.forEach(r => {
+          if (!still) r.x += dt * spd * mob;
+          const third = (r.el.scrollWidth + (parseFloat(getComputedStyle(r.el).columnGap) || 0)) / 3;
+          const off = r.x % third;
+          r.el.style.transform = `translate3d(${r.dir < 0 ? -off : -third + off}px,0,0)`;
+        });
+      }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
   const lm = document.getElementById('loadmap');
   if (lm) lm.addEventListener('click', () => {
     const f = document.createElement('iframe');
