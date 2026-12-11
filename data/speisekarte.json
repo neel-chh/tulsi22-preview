@@ -1,0 +1,989 @@
+{
+ "_hinweis": "Speisekarte Tulsi 22, übernommen von der bisherigen tulsi22.at und aus tulsi_speisekarte.pdf (Stand 11.12.2026); S in der gedruckten Karte = scharf. Felder je Gericht: de, en (optional), text_de, text_en (optional), preis (leer = rot als fehlend markiert), allergene (Buchstaben), kost ('' | 'veg' | 'vegan'), scharf (0 oder 1), hinweis_de/hinweis_en. Fehlt ein englischer Text, wird der deutsche gezeigt.",
+ "kategorien": [
+  {
+   "id": "vorspeisen",
+   "de": "Vorspeisen",
+   "en": "Starters",
+   "foto": "img/r4642.jpg",
+   "gerichte": [
+    {
+     "de": "Avocado Hamudi (Jhalmuri) Chaat",
+     "preis": "9,50",
+     "text_de": "Cremige Avocado trifft auf würzige Erdäpfel und knusprigen Puffreis. Mit indischen Gewürzen und frischen Kräutern verfeinert und mit essbaren Blüten garniert.",
+     "text_en": "Creamy avocado with spiced potatoes and crispy puffed rice, finished with Indian spices and fresh herbs and garnished with edible flowers.",
+     "kost": "vegan"
+    },
+    {
+     "de": "Panipuri Shots",
+     "preis": "7,50",
+     "text_de": "Knusprige Panipuri, gefüllt mit würzigen Erdäpfeln und Kichererbsen. Dazu erfrischendes Minz-Koriander-Wasser und fruchtiges Tamarinden-Chutney.",
+     "allergene": "A",
+     "text_en": "Crispy pani puri filled with spiced potatoes and chickpeas, served with refreshing mint-coriander water and tangy tamarind chutney.",
+     "kost": "veg"
+    },
+    {
+     "de": "Samosa",
+     "preis": "7,20",
+     "text_de": "Knusprig gebackene Teigtaschen, gefüllt mit würzigen Erdäpfeln, Erbsen und Cashewkernen.",
+     "allergene": "A",
+     "text_en": "Crispy pastry parcels filled with spiced potatoes, peas and cashew nuts.",
+     "kost": "veg"
+    },
+    {
+     "de": "Samosa Chole Chaat",
+     "preis": "11,90",
+     "text_de": "Ein beliebter Street-Food-Klassiker: knusprige Samosa mit Joghurt, Tamarinden-Chutney, Koriander-Chutney und knusprigen Erdäpfel-Nudeln.",
+     "allergene": "A, G",
+     "text_en": "A popular street-food favourite: crispy samosas served with yoghurt, tamarind chutney, coriander chutney and crispy potato noodles.",
+     "kost": "veg"
+    },
+    {
+     "de": "Chicken Cream Soup",
+     "preis": "6,50",
+     "text_de": "Cremige Hühnersuppe nach indischer Art, mit zartem Hühnerfleisch, aromatischen Gewürzen und einem Hauch Obers.",
+     "allergene": "G",
+     "text_en": "Indian-style creamy chicken soup with tender chicken, aromatic spices and a touch of cream."
+    }
+   ]
+  },
+  {
+   "id": "salate",
+   "de": "Salate",
+   "en": "Salads",
+   "foto": "img/l4734.jpg",
+   "gerichte": [
+    {
+     "de": "Masala-Salat",
+     "preis": "7,50",
+     "text_de": "Frische Paradeiser, Gurke und rote Zwiebel, mit Erdnüssen bestreut und mit Zitronensaft, Chili, Koriander und hausgemachtem Masala abgeschmeckt.",
+     "allergene": "E",
+     "text_en": "Fresh tomatoes, cucumber and red onion, topped with peanuts and seasoned with lemon juice, chilli, coriander and homemade masala.",
+     "kost": "vegan"
+    },
+    {
+     "de": "Gemischter Salat",
+     "preis": "7,50",
+     "text_de": "Verschiedene Blattsalate mit Kirschtomaten, Gurken, Radieschen und frischen Kräutern, dazu ein leichtes Dressing nach Wahl.",
+     "allergene": "M",
+     "text_en": "Mixed leaf salad with cherry tomatoes, cucumber, radishes and fresh herbs, served with a light dressing of your choice.",
+     "kost": "vegan"
+    }
+   ]
+  },
+  {
+   "id": "tandoor",
+   "de": "Tandoor",
+   "en": "Tandoor Starters",
+   "foto": "img/r4585.jpg",
+   "gerichte": [
+    {
+     "de": "Paneer Tikka",
+     "preis": "11,90",
+     "text_de": "Hausgemachter indischer Frischkäse, in aromatischen Gewürzen mariniert und mit Paprika und Zwiebeln im Tandoor gegrillt. Dazu Minz-Koriander-Chutney.",
+     "allergene": "G",
+     "text_en": "Homemade Indian paneer marinated in aromatic spices and grilled in the tandoor with bell peppers and onions. Served with mint-coriander chutney.",
+     "kost": "veg"
+    },
+    {
+     "de": "Chicken Tikka",
+     "preis": "10,90",
+     "text_de": "Zarte Hühnerschenkelstücke, in hausgemachtem Tandoori-Masala mariniert und aromatisch gewürzt.",
+     "allergene": "G",
+     "text_en": "Tender chicken thigh pieces marinated in our homemade tandoori masala and seasoned with aromatic spices."
+    },
+    {
+     "de": "Chicken Seekh Kebab",
+     "preis": "8,90",
+     "text_de": "Saftiges Kebab aus würzigem Hühnerfaschiertem, gegrillt und mit Knoblauchsauce serviert.",
+     "allergene": "C",
+     "text_en": "Juicy kebab made from seasoned minced chicken, grilled and served with garlic sauce."
+    },
+    {
+     "de": "Tandoori Chicken",
+     "preis": "13,90",
+     "text_de": "Hühnerkeulen, in hausgemachtem Tandoori-Masala mariniert, mit hausgemachter Soße.",
+     "allergene": "G",
+     "text_en": "Chicken drumsticks marinated in homemade tandoori masala, served with homemade sauce."
+    },
+    {
+     "de": "Mixed Grill",
+     "preis": "15,90",
+     "text_de": "Eine Auswahl indischer Tandoor-Klassiker: Chicken Tikka, Chicken Seekh Kebab und Tandoori Chicken, mit traditionellen Gewürzen mariniert und im Tandoor gegrillt.",
+     "allergene": "C, G",
+     "text_en": "A selection of Indian tandoor favourites: chicken tikka, chicken seekh kebab and tandoori chicken, marinated in traditional spices and grilled in the tandoor."
+    }
+   ]
+  },
+  {
+   "id": "vegetarisch",
+   "de": "Vegetarisch",
+   "en": "Vegetarian",
+   "foto": "img/l4506.jpg",
+   "gerichte": [
+    {
+     "de": "Aloo Matar Paneer",
+     "preis": "17,90",
+     "text_de": "Indischer Frischkäse mit Erdäpfeln und Erbsen in einer aromatischen Tomatensauce. Mit Reis.",
+     "allergene": "G",
+     "kost": "veg",
+     "text_en": "Indian paneer cheese with potatoes and peas in an aromatic tomato sauce. With rice."
+    },
+    {
+     "de": "Palak Paneer",
+     "preis": "19,50",
+     "text_de": "Indischer Frischkäse mit Paradeisern und Zwiebeln in einer cremigen Spinatsauce, fein mit indischen Gewürzen abgeschmeckt. Mit Reis.",
+     "allergene": "G",
+     "kost": "veg",
+     "text_en": "Indian paneer cheese with tomatoes and onions in a creamy spinach sauce, delicately seasoned with Indian spices. With rice."
+    },
+    {
+     "de": "Paneer Makhani",
+     "preis": "19,50",
+     "text_de": "Im Tandoor gegrillter indischer Frischkäse in einer cremigen Tomaten-Butter-Sauce mit feiner Röstaromatik. Mit Reis.",
+     "allergene": "G, H",
+     "kost": "veg",
+     "text_en": "Tandoor-grilled Indian paneer in a creamy tomato-butter sauce with delicate roasted notes. With rice."
+    },
+    {
+     "de": "Malai Kofta",
+     "preis": "17,50",
+     "text_de": "Zarte Gemüsebällchen mit Frischkäse in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+     "allergene": "A, G, H",
+     "kost": "veg",
+     "text_en": "Tender vegetable dumplings with paneer cheese in a creamy cashew-almond sauce. With rice."
+    },
+    {
+     "de": "Vegetarian Korma",
+     "preis": "18,90",
+     "text_de": "Gemüse und indischer Frischkäse, vereint in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+     "allergene": "G, H",
+     "kost": "veg",
+     "text_en": "Vegetables and Indian paneer cheese combined in a creamy cashew-almond sauce. With rice."
+    },
+    {
+     "de": "Dal Makhani",
+     "preis": "17,90",
+     "text_de": "Rajma-Bohnen und schwarze Linsen, langsam über Nacht geschmort und mit Garam Masala und ausgewählten indischen Gewürzen verfeinert. Mit Reis.",
+     "allergene": "A, G",
+     "kost": "veg",
+     "text_en": "Rajma beans and black lentils slow-cooked overnight and finished with garam masala and selected Indian spices. With rice."
+    },
+    {
+     "de": "Palak Kofta",
+     "preis": "18,50",
+     "text_de": "Gemüsebällchen in einer aromatischen, samtigen Blattspinatsauce. Mit Reis.",
+     "allergene": "A, G, H",
+     "kost": "veg",
+     "text_en": "Vegetable dumplings in an aromatic, velvety leaf spinach sauce. With rice."
+    },
+    {
+     "de": "Veg Makhani",
+     "preis": "18,50",
+     "text_de": "Gemischtes Gemüse in einer cremigen Tomaten-Butter-Sauce mit feinen Röstaromen. Mit Reis.",
+     "allergene": "G, H",
+     "kost": "veg",
+     "text_en": "Mixed vegetables in a creamy tomato-butter sauce with delicate roasted notes. With rice."
+    }
+   ]
+  },
+  {
+   "id": "vegan",
+   "de": "Vegan",
+   "en": "Vegan",
+   "foto": "img/r4784.jpg",
+   "gerichte": [
+    {
+     "de": "Palak Aloo",
+     "preis": "16,90",
+     "text_de": "Zarte Erdäpfel in einem aromatischen veganen Spinat-Curry. Mit Reis.",
+     "kost": "vegan",
+     "text_en": "Tender potatoes in an aromatic vegan spinach curry. With rice."
+    },
+    {
+     "de": "Palak Tofu",
+     "preis": "17,90",
+     "text_de": "Tofu in einem aromatischen veganen Spinat-Curry. Mit Reis.",
+     "kost": "vegan",
+     "text_en": "Tofu in an aromatic vegan spinach curry. With rice."
+    },
+    {
+     "de": "Mixed Vegetables",
+     "preis": "17,50",
+     "text_de": "Verschiedenes Gemüse, schonend gegart und in einer aromatischen indischen Currysauce serviert. Mit Reis.",
+     "kost": "vegan",
+     "text_en": "A selection of vegetables gently cooked and served in an aromatic Indian curry sauce. With rice."
+    },
+    {
+     "de": "Dal Tarka",
+     "preis": "16,90",
+     "text_de": "Cremige Toor-Linsen, verfeinert mit einer aromatischen Tarka aus Garam Masala und indischen Gewürzen. Mit Reis.",
+     "kost": "vegan",
+     "text_en": "Creamy toor dal finished with an aromatic tarka of garam masala and Indian spices. With rice."
+    },
+    {
+     "de": "Aloo Wadiyan",
+     "preis": "17,50",
+     "text_de": "Würzig-scharfes Curry aus Erdäpfeln und sonnengetrockneten Urad-Dal-Nuggets. Mit Reis.",
+     "allergene": "A",
+     "scharf": 1,
+     "kost": "vegan",
+     "text_en": "A spicy potato curry with sun-dried urad dal nuggets. With rice."
+    },
+    {
+     "de": "Channa Masala",
+     "preis": "17,50",
+     "text_de": "Kichererbsen in einer würzigen Tomaten-Zwiebel-Sauce mit Ingwer, Knoblauch und aromatischen indischen Gewürzen. Mit Reis.",
+     "kost": "vegan",
+     "text_en": "Chickpeas simmered in a spiced tomato and onion sauce with ginger, garlic and aromatic Indian spices. With rice."
+    }
+   ]
+  },
+  {
+   "id": "huhn",
+   "de": "Huhn",
+   "en": "Chicken",
+   "foto": "img/r5086.jpg",
+   "gerichte": [
+    {
+     "de": "Chef’s Chicken Curry",
+     "preis": "19,50",
+     "text_de": "Aromatisches Hühnercurry mit ausgewählten indischen Gewürzen. Auf Wunsch als scharfes Vindaloo oder als Kashmiri-Chili-Variante (+1 €). Mit Reis.",
+     "hinweis_de": "scharf auf Wunsch",
+     "hinweis_en": "spicy on request",
+     "text_en": "Aromatic chicken curry with selected Indian spices. On request as spicy vindaloo or as a Kashmiri chilli version (+€1). With rice."
+    },
+    {
+     "de": "Butter Chicken",
+     "preis": "20,50",
+     "text_de": "Zarte Hühnerfiletstücke, im Tandoor gegrillt und in einer milden, cremigen Tomaten-Butter-Sauce serviert. Mit Reis.",
+     "allergene": "G, H",
+     "text_en": "Tender chicken pieces grilled in the tandoor and served in a mild, creamy tomato-butter sauce. With rice."
+    },
+    {
+     "de": "Chicken Tikka Masala",
+     "preis": "20,50",
+     "text_de": "Im Tandoor gegrillte Hühnerfiletstücke in einer würzig-aromatischen Tomatensauce mit Paprika und Knoblauch. Mit Reis.",
+     "allergene": "G, H",
+     "text_en": "Tandoor-grilled chicken pieces in a flavourful tomato sauce with paprika and garlic. With rice."
+    },
+    {
+     "de": "Chicken Korma",
+     "preis": "20,50",
+     "text_de": "Zartes Hühnerfleisch in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+     "allergene": "G, H",
+     "text_en": "Tender chicken in a creamy cashew-almond sauce. With rice."
+    }
+   ]
+  },
+  {
+   "id": "fisch",
+   "de": "Fisch",
+   "en": "Fish & Seafood",
+   "foto": "img/r4696.jpg",
+   "gerichte": [
+    {
+     "de": "Prawns Korma",
+     "preis": "24,50",
+     "text_de": "Saftige Garnelen in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+     "allergene": "D, G, H",
+     "text_en": "Juicy prawns in a creamy cashew-almond sauce. With rice."
+    },
+    {
+     "de": "Fisch Goa · Lachsfilet",
+     "preis": "24,50",
+     "text_de": "Lachsfilet in einer Sauce aus Kokos, Cashewkernen und Mandeln. Mit Reis.",
+     "allergene": "D, G, H",
+     "text_en": "Salmon fillet in a sauce of coconut, cashews and almonds. With rice."
+    },
+    {
+     "de": "Karela Fish Curry",
+     "preis": "22,50",
+     "text_de": "Zartes Fischfilet in einem aromatischen Kokos-Curry mit Curryblättern und Senfsamen. Mit Reis.",
+     "allergene": "D",
+     "text_en": "Tender fish fillet in an aromatic coconut curry with curry leaves and mustard seeds. With rice."
+    }
+   ]
+  },
+  {
+   "id": "lamm",
+   "de": "Lamm",
+   "en": "Lamb",
+   "foto": "img/l5054.jpg",
+   "gerichte": [
+    {
+     "de": "Lal Maas",
+     "preis": "31,00",
+     "text_de": "Würzige Lammcurry-Spezialität aus Rajasthan, mit roten Mathania-Chilis und rauchigen Gewürznoten. Mit Reis.",
+     "allergene": "G",
+     "scharf": 1,
+     "text_en": "A spicy lamb curry from Rajasthan, featuring red Mathania chillies and smoky spice notes. With rice."
+    }
+   ]
+  },
+  {
+   "id": "beilagen",
+   "de": "Beilagen",
+   "en": "Sides",
+   "foto": "img/r4867.jpg",
+   "gerichte": [
+    {
+     "de": "Naan",
+     "preis": "4,20",
+     "text_de": "Klassisches indisches Fladenbrot aus Weizenmehl.",
+     "allergene": "A, C, G",
+     "text_en": "Classic Indian flatbread made with wheat flour.",
+     "kost": "veg"
+    },
+    {
+     "de": "Garlic Naan",
+     "preis": "4,90",
+     "text_de": "Indisches Weizenfladenbrot, mit Knoblauch und Koriander verfeinert.",
+     "allergene": "A, C, G",
+     "text_en": "Indian wheat flatbread finished with garlic and coriander.",
+     "kost": "veg"
+    },
+    {
+     "de": "Truffle Naan",
+     "preis": "5,50",
+     "text_de": "Indisches Weizenfladenbrot, mit Trüffelbutter verfeinert.",
+     "allergene": "A, C, G",
+     "text_en": "Indian wheat flatbread finished with truffle butter.",
+     "kost": "veg"
+    },
+    {
+     "de": "Missi Roti",
+     "preis": "4,50",
+     "text_de": "Fladenbrot aus Weizen- und Kichererbsenmehl, traditionell mit Kreuzkümmel und Ajwain gewürzt.",
+     "allergene": "A",
+     "text_en": "Savoury flatbread made with wheat and chickpea flour, traditionally seasoned with cumin and ajwain.",
+     "kost": "veg"
+    },
+    {
+     "de": "Tandoori Roti",
+     "preis": "3,90",
+     "text_de": "Indisches Vollkornfladenbrot, im Tandoor gebacken, mit typischen Röstaromen.",
+     "allergene": "A",
+     "text_en": "Indian whole-wheat flatbread baked in the tandoor with characteristic toasted notes.",
+     "kost": "veg"
+    },
+    {
+     "de": "Basmati-Reis",
+     "preis": "4,50",
+     "text_de": "Duftender Basmati-Reis als klassische Beilage.",
+     "text_en": "Fragrant basmati rice, a classic accompaniment.",
+     "kost": "vegan"
+    },
+    {
+     "de": "Pulao-Reis",
+     "preis": "5,50",
+     "text_de": "Aromatischer Pulao-Reis mit Nüssen, Erbsen und Rosinen.",
+     "allergene": "H",
+     "text_en": "Fragrant pulao rice with nuts, peas and raisins.",
+     "kost": "vegan"
+    },
+    {
+     "de": "Raita",
+     "preis": "7,90",
+     "text_de": "Erfrischender Joghurt mit Gurken, Paradeisern und Chaat Masala.",
+     "allergene": "G",
+     "text_en": "Refreshing yoghurt with cucumber, tomatoes and chaat masala.",
+     "kost": "veg"
+    }
+   ]
+  },
+  {
+   "id": "papadam",
+   "de": "Papadam & Chutneys",
+   "en": "Papadam, Chutneys & Pickles",
+   "foto": "img/4883.jpg",
+   "gerichte": [
+    {
+     "de": "Papadam (2 Stk.)",
+     "preis": "3,90",
+     "text_de": "Dünne, knusprige Linsenfladen, serviert mit einer Auswahl an Chutneys.",
+     "text_en": "Two thin, crispy lentil wafers served with a selection of chutneys.",
+     "kost": "veg"
+    },
+    {
+     "de": "Mix Papadam (für 3–4 Pers.)",
+     "preis": "7,90",
+     "text_de": "Verschiedene knusprige Papadam-Sorten, serviert mit verschiedenen Chutneys.",
+     "text_en": "A selection of crispy papadams in different flavours, served with assorted chutneys.",
+     "kost": "veg"
+    },
+    {
+     "de": "Mango-Chutney",
+     "preis": "3,50",
+     "kost": "vegan"
+    },
+    {
+     "de": "Tamarinden-Chutney",
+     "preis": "3,50",
+     "kost": "vegan"
+    },
+    {
+     "de": "Minz-Koriander-Chutney",
+     "preis": "3,50",
+     "kost": "vegan"
+    },
+    {
+     "de": "Minz-Joghurt-Chutney",
+     "preis": "3,50",
+     "allergene": "G",
+     "kost": "veg"
+    },
+    {
+     "de": "Mixed Pickle",
+     "preis": "3,50",
+     "kost": "vegan"
+    }
+   ]
+  },
+  {
+   "id": "nachspeisen",
+   "de": "Nachspeisen",
+   "en": "Desserts",
+   "foto": "img/f4897.jpg",
+   "gerichte": [
+    {
+     "de": "Gemischtes Eis, 3 Kugeln",
+     "preis": "8,20",
+     "text_de": "Drei Kugeln Eis nach Wahl, auf Wunsch mit Schlagobers.",
+     "allergene": "G, H",
+     "text_en": "Three scoops of assorted ice cream, with whipped cream on request.",
+     "kost": "veg"
+    },
+    {
+     "de": "Eis je Kugel",
+     "preis": "2,80",
+     "kost": "veg",
+     "en": "Ice cream per scoop"
+    },
+    {
+     "de": "Gulab Jamun",
+     "preis": "8,00",
+     "text_de": "Zwei goldbraun frittierte Milchbällchen mit Mango-Eis – ein beliebter Klassiker der indischen Küche.",
+     "allergene": "G, H",
+     "text_en": "Two golden fried milk balls served with mango ice cream, a beloved classic of Indian cuisine.",
+     "kost": "veg"
+    },
+    {
+     "de": "Vegan Besan Mishty",
+     "preis": "8,50",
+     "text_de": "Geröstetes Kichererbsenmehl mit veganer Pflanzenbutter und Rohrzucker, mit Kardamom verfeinert und mit veganer Fruchtsauce serviert.",
+     "allergene": "H",
+     "kost": "vegan",
+     "text_en": "Roasted chickpea flour with vegan plant-based butter and raw sugar, flavoured with cardamom and served with vegan fruit sauce."
+    },
+    {
+     "de": "Moong Dal Halwa",
+     "preis": "8,50",
+     "text_de": "Traditionelles, warmes indisches Linsen-Dessert mit Safran, Kardamom und gerösteten Nüssen.",
+     "allergene": "G, H",
+     "text_en": "Traditional warm Indian lentil dessert infused with saffron, cardamom and roasted nuts.",
+     "kost": "veg"
+    }
+   ]
+  },
+  {
+   "id": "getraenke",
+   "de": "Getränke",
+   "en": "Drinks",
+   "foto": "img/v5117.jpg",
+   "gruppen": [
+    {
+     "de": "Aperitif & Saisongetränke",
+     "en": "Pre-dinner & seasonal drinks",
+     "gerichte": [
+      {
+       "de": "Rikshaw Driver ⅛ l",
+       "preis": "6,50",
+       "text_de": "Sekt, Mango, Cranberry, Zitronensaft"
+      },
+      {
+       "de": "Prosecco Spumante 0,1 / 0,75 l",
+       "preis": "4,70 / 36,00",
+       "text_de": "Brut Treviso DOC, Salatin"
+      },
+      {
+       "de": "Schlumberger 0,75 l",
+       "preis": "35,00"
+      },
+      {
+       "de": "Indian Spritz",
+       "preis": "8,50",
+       "text_de": "Roter Traminer, Schweppes Dry Tonic, Mandarine"
+      },
+      {
+       "de": "Pink Elephant (neu)",
+       "preis": "10,90",
+       "text_de": "Tanqueray Rangpur Gin, Zitronen- & Limettensaft, Rosenlimo",
+       "en": "Pink Elephant (new)"
+      },
+      {
+       "de": "Bombay Pimm’s (neu)",
+       "preis": "12,50",
+       "text_de": "Gin, Minze, Granatapfel, Zitrone, Koriander, Ginger Beer",
+       "en": "Bombay Pimm’s (new)"
+      },
+      {
+       "de": "Spicy Indian",
+       "preis": "8,90",
+       "text_de": "Ginger Beer mit Isle of Jura oder Old Monk Rum"
+      },
+      {
+       "de": "Mangolini",
+       "preis": "6,50",
+       "text_de": "Mango, Prosecco, Zitronensaft"
+      },
+      {
+       "de": "Cape Codder",
+       "preis": "10,50",
+       "text_de": "Vodka, Limette, Cranberrysaft"
+      }
+     ]
+    },
+    {
+     "de": "Alkoholfreie Aperitifs",
+     "en": "Non-alcoholic aperitifs",
+     "gerichte": [
+      {
+       "de": "Virgin Mojito",
+       "preis": "7,20",
+       "text_de": "Frische Limette, Soda, Holunder und Minze"
+      },
+      {
+       "de": "Mango Mint Cooler",
+       "preis": "6,50",
+       "text_de": "Mangofruchtfleisch, Minzsirup, Soda und Minze"
+      },
+      {
+       "de": "Tulsi Guava Fizz 0,3 l",
+       "preis": "6,50",
+       "text_de": "Guava-Chili-Sirup, Chaat Masala, schwarzes Salz, Soda und Eiswürfel"
+      }
+     ]
+    },
+    {
+     "de": "Weißwein",
+     "en": "White Wine",
+     "gerichte": [
+      {
+       "de": "Wiener Gemischter Satz DAC Bio",
+       "preis": "5,90 / 35,00"
+      },
+      {
+       "de": "Grüner Veltliner Federspiel",
+       "preis": "5,90 / 35,00"
+      },
+      {
+       "de": "Kalmuck",
+       "preis": "6,20 / 37,00"
+      },
+      {
+       "de": "Roter Veltliner",
+       "preis": "6,20 / 37,00"
+      },
+      {
+       "de": "Gelber Muskateller Bio",
+       "preis": "6,50 / 39,00"
+      },
+      {
+       "de": "Pinot Blanc Seeberg Bio",
+       "preis": "39,00"
+      },
+      {
+       "de": "Sauvignon Blanc, Kamptal",
+       "preis": "42,00"
+      },
+      {
+       "de": "Goru Blanco, Spanien",
+       "preis": "39,00"
+      },
+      {
+       "de": "Rotgipfler, Weingut Biegler",
+       "preis": ""
+      }
+     ],
+     "einheit_de": "⅛ l / 0,75 l",
+     "einheit_en": "⅛ l / 0,75 l"
+    },
+    {
+     "de": "Rot & Rosé",
+     "en": "Red & Rosé",
+     "gerichte": [
+      {
+       "de": "Zweigelt Carnuntum, Michael Auer",
+       "preis": "5,70 / 33,00"
+      },
+      {
+       "de": "The Cicada",
+       "preis": "5,70 / 33,00",
+       "text_de": "Grenache, Carignan"
+      },
+      {
+       "de": "Merlot Reserve, Leo Aumann",
+       "preis": "6,70 / 39,00"
+      },
+      {
+       "de": "Rosé G&R Friedbaumer",
+       "preis": "6,20 / 35,00"
+      },
+      {
+       "de": "Garnacha, Ego Bodegas",
+       "preis": "39,00"
+      },
+      {
+       "de": "Blaufränkisch, Gesellmann",
+       "preis": "37,00"
+      }
+     ],
+     "einheit_de": "⅛ l / 0,75 l",
+     "einheit_en": "⅛ l / 0,75 l"
+    },
+    {
+     "de": "Spritzer",
+     "en": "Spritzer",
+     "gerichte": [
+      {
+       "de": "Weißer Spritzer",
+       "preis": "4,70",
+       "text_de": "Veltliner, Soda"
+      },
+      {
+       "de": "Kaiserspritzer",
+       "preis": "6,20"
+      },
+      {
+       "de": "Aperol Spritzer",
+       "preis": "6,90"
+      },
+      {
+       "de": "Hugo",
+       "preis": "7,20"
+      },
+      {
+       "de": "Melone Hugo",
+       "preis": "7,20"
+      },
+      {
+       "de": "Lillet Spritzer",
+       "preis": "7,20"
+      },
+      {
+       "de": "Taj Mahal Spritzer",
+       "preis": "6,20",
+       "text_de": "Mango"
+      }
+     ],
+     "einheit_de": "¼ l",
+     "einheit_en": "¼ l"
+    },
+    {
+     "de": "Bier",
+     "en": "Beer",
+     "gerichte": [
+      {
+       "de": "Budweiser vom Fass",
+       "preis": "4,70 / 5,90"
+      },
+      {
+       "de": "Hausgemachter Radler",
+       "preis": "3,80 / 4,60"
+      },
+      {
+       "de": "Weihenstephan Weißbier 0,5 l",
+       "preis": "5,80"
+      },
+      {
+       "de": "Kingfisher Premium 0,3 l",
+       "preis": "4,70"
+      },
+      {
+       "de": "Budweiser alkoholfrei 0,33 l",
+       "preis": "4,70"
+      }
+     ],
+     "einheit_de": "0,3 l / 0,5 l",
+     "einheit_en": "0,3 l / 0,5 l"
+    },
+    {
+     "de": "Gin · Gin & Tonic",
+     "en": "Gin · Gin & Tonic",
+     "gerichte": [
+      {
+       "de": "Original Bombay",
+       "preis": "10,50 / 7,20"
+      },
+      {
+       "de": "Tanqueray Rangpur",
+       "preis": "10,50 / 7,50"
+      },
+      {
+       "de": "Blue Gin",
+       "preis": "11,50 / 7,20"
+      },
+      {
+       "de": "Boodles",
+       "preis": "10,50 / 7,20"
+      },
+      {
+       "de": "Plymouth",
+       "preis": "9,90 / 7,20"
+      },
+      {
+       "de": "Opihr Oriental Spiced Gin",
+       "preis": "11,50 / 6,50"
+      }
+     ],
+     "einheit_de": "G&T / 4 cl",
+     "einheit_en": "G&T / 4 cl"
+    },
+    {
+     "de": "Whisky & Schnaps",
+     "en": "Whisky & Schnaps",
+     "gerichte": [
+      {
+       "de": "Monkey Shoulder",
+       "preis": "11,50",
+       "text_de": "Blended Malt Scotch · leicht und exotisch"
+      },
+      {
+       "de": "Glenmorangie",
+       "preis": "10,50",
+       "text_de": "Sherry-Fass-Finish · beerenfruchtig-mild"
+      },
+      {
+       "de": "Isle of Jura 10 yrs",
+       "preis": "9,90",
+       "text_de": "Islands · malzig-süß, würzig, Prise Meersalz"
+      },
+      {
+       "de": "Bunnahabhain 12 yrs",
+       "preis": "11,50",
+       "text_de": "Islay · nussig, kraftvoll, Vanille & Karamell"
+      },
+      {
+       "de": "Johnnie Walker Black Label 12 yrs",
+       "preis": "9,90",
+       "text_de": "Blended Scotch · seidig, ikonisch"
+      },
+      {
+       "de": "Chivas Regal 12 yrs",
+       "preis": "9,90",
+       "text_de": "Blended Scotch · leicht süßlich, drall und rund"
+      },
+      {
+       "de": "Schnaps 2 cl",
+       "preis": "3,50",
+       "text_de": "Grappa / Mango / Obstler"
+      }
+     ],
+     "einheit_de": "4 cl",
+     "einheit_en": "4 cl"
+    },
+    {
+     "de": "Hausgemacht & Säfte",
+     "en": "Homemade & Juices",
+     "gerichte": [
+      {
+       "de": "Eistee 0,375 l",
+       "preis": "5,20",
+       "text_de": "Maracuja / Lemongrass / Ingwer"
+      },
+      {
+       "de": "Mango Lassi",
+       "preis": "4,90"
+      },
+      {
+       "de": "Salziges Lassi",
+       "preis": "4,50",
+       "en": "Salted Lassi"
+      },
+      {
+       "de": "Litschi mit Soda 0,25 / 0,5 l",
+       "preis": "3,70 / 5,50",
+       "en": "Lychee & soda 0,25 / 0,5 l"
+      },
+      {
+       "de": "Guave mit Soda 0,25 / 0,5 l",
+       "preis": "3,70 / 5,50",
+       "en": "Guava & soda 0,25 / 0,5 l"
+      },
+      {
+       "de": "Litschi oder Guave mit Wasser 0,25 / 0,5 l",
+       "preis": "3,20 / 4,50"
+      }
+     ]
+    },
+    {
+     "de": "Alkoholfrei",
+     "en": "Soft Drinks",
+     "gerichte": [
+      {
+       "de": "Litschisaft",
+       "preis": "3,20 / 6,50",
+       "en": "Lychee juice"
+      },
+      {
+       "de": "Guavensaft",
+       "preis": "3,20 / 6,50",
+       "en": "Guava juice"
+      },
+      {
+       "de": "Apfelsaft naturtrüb",
+       "preis": "3,20 / 6,50"
+      },
+      {
+       "de": "Apfelsaft gespritzt",
+       "preis": "3,20 / 4,70"
+      },
+      {
+       "de": "Sparkling Pink Grapefruit 0,25 l",
+       "preis": "4,90"
+      },
+      {
+       "de": "Soda",
+       "preis": "1,70 / 3,20"
+      },
+      {
+       "de": "Soda Zitrone, Himbeer, Holunder",
+       "preis": "2,80 / 4,60"
+      },
+      {
+       "de": "Wasser Zitrone, Himbeer, Holunder",
+       "preis": "2,10 / 3,20"
+      },
+      {
+       "de": "Coca-Cola / Coca-Cola Zero 0,33 l",
+       "preis": "4,50"
+      },
+      {
+       "de": "Almdudler 0,33 l",
+       "preis": "4,20"
+      },
+      {
+       "de": "Mineralwasser 0,33 l",
+       "preis": "3,50"
+      },
+      {
+       "de": "Mineralwasser still / prickelnd 0,75 l",
+       "preis": "6,50"
+      },
+      {
+       "de": "Fever-Tree Ginger Beer 0,2 l",
+       "preis": "4,50"
+      },
+      {
+       "de": "Fever-Tree Tonic Water 0,2 l",
+       "preis": "4,50"
+      }
+     ],
+     "einheit_de": "0,25 l / 0,5 l",
+     "einheit_en": "0,25 l / 0,5 l"
+    },
+    {
+     "de": "Tee",
+     "en": "Tea",
+     "gerichte": [
+      {
+       "de": "Tulsi Orange-Ingwer",
+       "preis": "5,20"
+      },
+      {
+       "de": "Don Camillo",
+       "preis": "5,20"
+      },
+      {
+       "de": "Moringa Pur",
+       "preis": "5,20"
+      },
+      {
+       "de": "Moringa Lemon-Verbene",
+       "preis": "5,20"
+      },
+      {
+       "de": "Masala Chai",
+       "preis": "5,20"
+      },
+      {
+       "de": "Darjeeling Tigerhill",
+       "preis": "5,20"
+      },
+      {
+       "de": "Assam Golden Melange",
+       "preis": "5,20"
+      }
+     ],
+     "einheit_de": "je Kanne",
+     "einheit_en": "per pot"
+    },
+    {
+     "de": "Kaffee & Chai",
+     "en": "Coffee & Chai",
+     "gerichte": [
+      {
+       "de": "Espresso",
+       "preis": "2,80"
+      },
+      {
+       "de": "Melange",
+       "preis": "3,70"
+      },
+      {
+       "de": "Cappuccino",
+       "preis": "3,80"
+      },
+      {
+       "de": "Café Latte",
+       "preis": "3,90"
+      },
+      {
+       "de": "Masala Chai mit Milch",
+       "preis": "4,90",
+       "en": "Masala Chai with milk"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "allergene": [
+  [
+   "A",
+   "Gluten",
+   "Gluten"
+  ],
+  [
+   "C",
+   "Eier",
+   "Eggs"
+  ],
+  [
+   "D",
+   "Fisch",
+   "Fish"
+  ],
+  [
+   "E",
+   "Erdnüsse",
+   "Peanuts"
+  ],
+  [
+   "G",
+   "Milch",
+   "Milk"
+  ],
+  [
+   "H",
+   "Schalenfrüchte",
+   "Tree nuts"
+  ],
+  [
+   "M",
+   "Senf",
+   "Mustard"
+  ]
+ ]
+}
