@@ -274,22 +274,60 @@ document.documentElement.classList.add('no-tr');
   }
 }
 
-/* Mittagskarte: öffnet groß in der Seite statt in neuem Tab */
+/* Mittagskarte: öffnet groß in der Seite statt in neuem Tab.
+   Die Karte der Woche kommt aus data/mittag.json (im Admin-Bereich hochgeladen);
+   fehlt die Datei, bleibt die fest eingebaute Karte stehen. */
 {
   const sh = document.querySelector('.lu-sheet'), bt = document.querySelector('.lu-btns a');
+  let pages = sh ? [sh.getAttribute('href')] : [], fill = null;
   if (sh && 'showModal' in document.createElement('dialog')) {
     const d = document.createElement('dialog');
     d.className = 'lu-lb';
     d.setAttribute('aria-label', 'Mittagskarte');
     const x = document.createElement('button'); x.className = 'lu-x'; x.type = 'button'; x.setAttribute('aria-label', 'Schließen'); x.textContent = '×';
-    const im = document.createElement('img'); im.src = sh.getAttribute('href'); im.alt = 'Mittagskarte dieser Woche';
-    d.append(x, im); document.body.append(d);
+    fill = () => d.replaceChildren(x, ...pages.map((src, i) => { const im = document.createElement('img'); im.src = src; im.alt = pages.length > 1 ? 'Mittagskarte dieser Woche, Seite ' + (i + 1) : 'Mittagskarte dieser Woche'; return im; }));
+    fill(); document.body.append(d);
     const open = e => { e.preventDefault(); d.showModal(); d.scrollTop = 0; document.documentElement.style.overflow = 'hidden'; };
     const close = () => { d.classList.add('out'); setTimeout(() => { d.classList.remove('out'); d.close(); }, 220); };
     [sh, bt].forEach(a => a && a.addEventListener('click', open));
     d.addEventListener('click', close);
     d.addEventListener('cancel', e => { e.preventDefault(); close(); });
     d.addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+  }
+  if (sh) {
+    const esc = t => String(t).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+    const text = (el, de, en) => {
+      if (!el) return;
+      if (!de) { el.hidden = true; return; }
+      el.dataset.de = esc(de); el.dataset.en = esc(en || de);
+      el.innerHTML = document.documentElement.lang === 'en' ? el.dataset.en : el.dataset.de;
+      el.hidden = false;
+    };
+    const ok = s => typeof s === 'string' && /^data\/mittag\/[\w.-]+$/.test(s);
+    fetch('data/mittag.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(m => {
+      if (!m || !Array.isArray(m.pages)) return;
+      const list = m.pages.filter(p => p && ok(p.src));
+      const card = document.querySelector('.lu-card'), none = document.getElementById('lu-none'), pdf = document.getElementById('lu-pdf');
+      text(document.getElementById('lu-note'), m.note_de, m.note_en);
+      if (!list.length) {            // Karte wurde im Admin-Bereich von der Website genommen
+        if (card) card.hidden = true; if (bt) bt.hidden = true; if (none) none.hidden = false;
+        return;
+      }
+      const dt = v => /^\d{4}-\d\d-\d\d$/.test(v || '') ? new Date(v + 'T12:00:00') : null;
+      const range = (a, b, loc, dot) => {
+        const mon = d => d.toLocaleDateString(loc, {month: 'long'}), full = d => d.getDate() + dot + ' ' + mon(d);
+        if (!b || +a === +b) return full(a);
+        return a.getMonth() === b.getMonth() ? a.getDate() + dot + '–' + full(b) : full(a) + ' – ' + full(b);
+      };
+      const wa = dt(m.week_from), wb = dt(m.week_to);
+      if (wa) text(document.getElementById('lu-week'), range(wa, wb, 'de-AT', '.'), range(wa, wb, 'en-GB', ''));
+      else text(document.getElementById('lu-week'), m.week, m.week);
+      const im = sh.querySelector('img'), p0 = list[0];
+      if (p0.w && p0.h) { im.width = p0.w; im.height = p0.h; }
+      im.src = p0.src; sh.href = p0.src; if (bt) bt.href = p0.src;
+      pages = list.map(p => p.src); if (fill) fill();
+      if (pdf && ok(m.pdf)) { pdf.href = m.pdf; pdf.hidden = false; }
+    }).catch(() => {});
   }
 }
 
@@ -364,3 +402,23 @@ document.documentElement.classList.add('no-tr');
 /* Start: Anfangszustände ohne Übergang setzen, erst danach sichtbar machen und animieren */
 void document.body.offsetHeight;
 document.documentElement.classList.remove('no-tr', 'js-boot');
+
+/* Fotoband: Zeilen und Zoom */
+{
+  const rv = document.querySelector('.reveal'), hd = rv && rv.querySelector('h2.rv-h'), im = rv && rv.querySelector('.bg img');
+  if (rv && hd && im && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let tk = false;
+    const go = () => {
+      tk = false;
+      const r = rv.getBoundingClientRect(), h = innerHeight;
+      if (r.bottom < -100 || r.top > h + 100) return;
+      const t = Math.min(1, Math.max(0, (h - r.top) / (h + r.height)));
+      im.style.setProperty('--rz', (1.12 - 0.12 * t).toFixed(4));
+      const q = hd.getBoundingClientRect();
+      if (q.top < h * 0.78 && q.bottom > 0) hd.classList.add('rv-in');
+    };
+    addEventListener('scroll', () => { if (!tk) { tk = true; requestAnimationFrame(go); } }, {passive:true});
+    addEventListener('resize', go);
+    go();
+  }
+}

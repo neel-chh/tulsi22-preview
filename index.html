@@ -109,8 +109,12 @@
       <p class="lu-kw" data-en="New every week">Jede Woche neu</p>
       <h2 data-en="Lunch this week.">Mittag diese Woche.</h2>
       <p class="lead" style="margin-top:22px" data-en="Monday to Friday there is a new lunch menu every week.">Von Montag bis Freitag gibt es jede Woche ein neues Mittagsmenü.</p>
+      <p class="lu-week" id="lu-week" hidden></p>
+      <p class="lu-note" id="lu-note" hidden></p>
+      <p class="lu-note" id="lu-none" hidden data-en="This week's lunch menu will follow shortly.">Die Mittagskarte für diese Woche folgt in Kürze.</p>
       <div class="btns lu-btns">
         <a class="btn fill" href="img/mittag/aktuell.jpg" target="_blank" rel="noopener" data-en="View the menu">Karte groß ansehen</a>
+        <a class="btn line" id="lu-pdf" href="#" target="_blank" rel="noopener" hidden><span data-en="Open as PDF">Als PDF öffnen</span></a>
       </div>
     </div>
     <div class="lu-card">
@@ -130,7 +134,7 @@
   </div>
   <div class="cap">
     <div>
-      <h2 data-en="Indian cuisine<br>meets fine dining.">Indische Küche<br>trifft Fine Dining.</h2>
+      <h2 class="rv-h" data-en="<span class=ln>Indian cuisine</span> <span class=ln>meets fine dining.</span>"><span class="ln">Indische Küche</span> <span class="ln">trifft Fine Dining.</span></h2>
     </div>
   </div>
 </section>
@@ -269,6 +273,7 @@
     </div>
   </div>
 </footer>
+
 
 
 <script src="app.js"></script>
