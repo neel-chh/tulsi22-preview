@@ -966,22 +966,17 @@ html.pre-solid .nav{background:var(--creme);color:var(--ink);box-shadow:0 1px 0 
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
 
-/* Speisekarte größer: breitere Karte, größere Schrift, mehr Luft zum Zierrahmen */
+/* Speisekarte kompakt: breite Karte, drei Spalten am Desktop, enge Abstände */
 .sk-karte>.wrap{max-width:calc(1360px + 2*var(--pad))}
-.sk-tabs{max-width:calc(1360px + 2*var(--pad));gap:12px}
-.sk-tabs button{min-height:48px;padding:0 24px;font-size:var(--t-b)}
-.sk-in{padding:clamp(56px,6vw,96px) clamp(34px,6vw,104px)}
-.sk-in h2{font-size:clamp(30px,3.2vw,46px)}
-.sk-row h3{font-size:var(--t-xl)}
-.sk-p{font-size:var(--t-xl)}
-.sk-d{padding-bottom:30px}
-.sk-d p{font-size:var(--t-b);max-width:52ch;margin-top:6px}
-.sk-al{font-size:var(--t-s)}
-.sk-g{font-size:clamp(20px,1.8vw,26px)}
-.sk-list{column-gap:clamp(48px,7vw,112px)}
+.sk-tabs{max-width:calc(1360px + 2*var(--pad));margin-bottom:20px}
+.sk-in{padding:44px clamp(34px,4vw,60px) 40px}
+.sk-in h2{font-size:clamp(26px,2.4vw,34px);margin-bottom:22px}
+.sk-d{padding-bottom:16px}
+.sk-d p{margin-top:2px;max-width:none;line-height:1.45}
+.sk-g{margin:10px 0 14px;padding-bottom:8px}
+.sk-list{column-gap:clamp(32px,3.4vw,56px)}
+@media (min-width:1200px){ .sk-list{columns:3} }
 @media (max-width:720px){
   .sk-panel::after{inset:6px;border-width:33px;border-image-width:33px}
-  .sk-in{padding:52px 26px}
-  .sk-row h3,.sk-p{font-size:var(--t-l)}
-  .sk-tabs button{min-height:44px;padding:0 18px;font-size:var(--t-s)}
+  .sk-in{padding:44px 26px 36px}
 }
