@@ -980,3 +980,4 @@ html.pre-solid .nav{background:var(--creme);color:var(--ink);box-shadow:0 1px 0 
   .sk-panel::after{inset:6px;border-width:33px;border-image-width:33px}
   .sk-in{padding:44px 26px 36px}
 }
+.sk-back{display:flex;justify-content:center;padding:0 var(--pad) clamp(64px,8vw,104px)}
