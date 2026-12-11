@@ -53,8 +53,17 @@
   const fromHash = () => { const k = data.kategorien.findIndex(c => '#' + c.id === location.hash); return k < 0 ? 0 : k; };
   addEventListener('hashchange', () => { if (data && fromHash() !== cur) show(fromHash(), { instant: true }); });
 
+  const lm = document.getElementById('loadmap');
+  if (lm) lm.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = 'https://maps.google.com/maps?q=' + encodeURIComponent('Tulsi 22 Hidden Indian Kitchen, Donau-City-Straße 13E, 1220 Wien') + '&z=16&output=embed';
+    f.title = 'Google Maps: Tulsi 22'; f.loading = 'lazy';
+    document.getElementById('map').replaceChildren(f);
+  });
+
   fetch('../data/speisekarte.json', { cache: 'no-cache' }).then(r => r.json()).then(j => {
     data = j; cur = fromHash(); drawTabs(); show(cur, { instant: true });
+    if (location.hash && j.kategorien.some(c => '#' + c.id === location.hash)) document.getElementById('karte').scrollIntoView();
     j.kategorien.forEach(c => { if (c.foto) new Image().src = '../' + c.foto; });
   }).catch(() => { inner.innerHTML = `<p>${lang === 'en' ? 'The menu could not be loaded. Please call us:' : 'Die Karte konnte nicht geladen werden. Rufen Sie uns gerne an:'} <a href="tel:+4312080879">+43 1 2080879</a></p>`; });
 }

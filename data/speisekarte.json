@@ -6,318 +6,318 @@
    "de": "Vorspeisen",
    "en": "Starters",
    "foto": "img/r4642.jpg",
-   "gerichte": [
+   "gruppen": [
     {
-     "de": "Avocado Hamudi (Jhalmuri) Chaat",
-     "preis": "9,50",
-     "text_de": "Cremige Avocado trifft auf würzige Erdäpfel und knusprigen Puffreis. Mit indischen Gewürzen und frischen Kräutern verfeinert und mit essbaren Blüten garniert.",
-     "text_en": "Creamy avocado with spiced potatoes and crispy puffed rice, finished with Indian spices and fresh herbs and garnished with edible flowers.",
-     "kost": "vegan"
+     "de": "",
+     "en": "",
+     "gerichte": [
+      {
+       "de": "Avocado Hamudi (Jhalmuri) Chaat",
+       "preis": "9,50",
+       "text_de": "Cremige Avocado trifft auf würzige Erdäpfel und knusprigen Puffreis. Mit indischen Gewürzen und frischen Kräutern verfeinert und mit essbaren Blüten garniert.",
+       "text_en": "Creamy avocado with spiced potatoes and crispy puffed rice, finished with Indian spices and fresh herbs and garnished with edible flowers.",
+       "kost": "vegan"
+      },
+      {
+       "de": "Panipuri Shots",
+       "preis": "7,50",
+       "text_de": "Knusprige Panipuri, gefüllt mit würzigen Erdäpfeln und Kichererbsen. Dazu erfrischendes Minz-Koriander-Wasser und fruchtiges Tamarinden-Chutney.",
+       "allergene": "A",
+       "text_en": "Crispy pani puri filled with spiced potatoes and chickpeas, served with refreshing mint-coriander water and tangy tamarind chutney.",
+       "kost": "veg"
+      },
+      {
+       "de": "Samosa",
+       "preis": "7,20",
+       "text_de": "Knusprig gebackene Teigtaschen, gefüllt mit würzigen Erdäpfeln, Erbsen und Cashewkernen.",
+       "allergene": "A",
+       "text_en": "Crispy pastry parcels filled with spiced potatoes, peas and cashew nuts.",
+       "kost": "veg"
+      },
+      {
+       "de": "Samosa Chole Chaat",
+       "preis": "11,90",
+       "text_de": "Ein beliebter Street-Food-Klassiker: knusprige Samosa mit Joghurt, Tamarinden-Chutney, Koriander-Chutney und knusprigen Erdäpfel-Nudeln.",
+       "allergene": "A, G",
+       "text_en": "A popular street-food favourite: crispy samosas served with yoghurt, tamarind chutney, coriander chutney and crispy potato noodles.",
+       "kost": "veg"
+      },
+      {
+       "de": "Chicken Cream Soup",
+       "preis": "6,50",
+       "text_de": "Cremige Hühnersuppe nach indischer Art, mit zartem Hühnerfleisch, aromatischen Gewürzen und einem Hauch Obers.",
+       "allergene": "G",
+       "text_en": "Indian-style creamy chicken soup with tender chicken, aromatic spices and a touch of cream."
+      }
+     ]
     },
     {
-     "de": "Panipuri Shots",
-     "preis": "7,50",
-     "text_de": "Knusprige Panipuri, gefüllt mit würzigen Erdäpfeln und Kichererbsen. Dazu erfrischendes Minz-Koriander-Wasser und fruchtiges Tamarinden-Chutney.",
-     "allergene": "A",
-     "text_en": "Crispy pani puri filled with spiced potatoes and chickpeas, served with refreshing mint-coriander water and tangy tamarind chutney.",
-     "kost": "veg"
+     "de": "Salate",
+     "en": "Salads",
+     "gerichte": [
+      {
+       "de": "Masala-Salat",
+       "preis": "7,50",
+       "text_de": "Frische Paradeiser, Gurke und rote Zwiebel, mit Erdnüssen bestreut und mit Zitronensaft, Chili, Koriander und hausgemachtem Masala abgeschmeckt.",
+       "allergene": "E",
+       "text_en": "Fresh tomatoes, cucumber and red onion, topped with peanuts and seasoned with lemon juice, chilli, coriander and homemade masala.",
+       "kost": "vegan"
+      },
+      {
+       "de": "Gemischter Salat",
+       "preis": "7,50",
+       "text_de": "Verschiedene Blattsalate mit Kirschtomaten, Gurken, Radieschen und frischen Kräutern, dazu ein leichtes Dressing nach Wahl.",
+       "allergene": "M",
+       "text_en": "Mixed leaf salad with cherry tomatoes, cucumber, radishes and fresh herbs, served with a light dressing of your choice.",
+       "kost": "vegan"
+      }
+     ]
     },
     {
-     "de": "Samosa",
-     "preis": "7,20",
-     "text_de": "Knusprig gebackene Teigtaschen, gefüllt mit würzigen Erdäpfeln, Erbsen und Cashewkernen.",
-     "allergene": "A",
-     "text_en": "Crispy pastry parcels filled with spiced potatoes, peas and cashew nuts.",
-     "kost": "veg"
-    },
-    {
-     "de": "Samosa Chole Chaat",
-     "preis": "11,90",
-     "text_de": "Ein beliebter Street-Food-Klassiker: knusprige Samosa mit Joghurt, Tamarinden-Chutney, Koriander-Chutney und knusprigen Erdäpfel-Nudeln.",
-     "allergene": "A, G",
-     "text_en": "A popular street-food favourite: crispy samosas served with yoghurt, tamarind chutney, coriander chutney and crispy potato noodles.",
-     "kost": "veg"
-    },
-    {
-     "de": "Chicken Cream Soup",
-     "preis": "6,50",
-     "text_de": "Cremige Hühnersuppe nach indischer Art, mit zartem Hühnerfleisch, aromatischen Gewürzen und einem Hauch Obers.",
-     "allergene": "G",
-     "text_en": "Indian-style creamy chicken soup with tender chicken, aromatic spices and a touch of cream."
+     "de": "Tandoor",
+     "en": "Tandoor Starters",
+     "gerichte": [
+      {
+       "de": "Paneer Tikka",
+       "preis": "11,90",
+       "text_de": "Hausgemachter indischer Frischkäse, in aromatischen Gewürzen mariniert und mit Paprika und Zwiebeln im Tandoor gegrillt. Dazu Minz-Koriander-Chutney.",
+       "allergene": "G",
+       "text_en": "Homemade Indian paneer marinated in aromatic spices and grilled in the tandoor with bell peppers and onions. Served with mint-coriander chutney.",
+       "kost": "veg"
+      },
+      {
+       "de": "Chicken Tikka",
+       "preis": "10,90",
+       "text_de": "Zarte Hühnerschenkelstücke, in hausgemachtem Tandoori-Masala mariniert und aromatisch gewürzt.",
+       "allergene": "G",
+       "text_en": "Tender chicken thigh pieces marinated in our homemade tandoori masala and seasoned with aromatic spices."
+      },
+      {
+       "de": "Chicken Seekh Kebab",
+       "preis": "8,90",
+       "text_de": "Saftiges Kebab aus würzigem Hühnerfaschiertem, gegrillt und mit Knoblauchsauce serviert.",
+       "allergene": "C",
+       "text_en": "Juicy kebab made from seasoned minced chicken, grilled and served with garlic sauce."
+      },
+      {
+       "de": "Tandoori Chicken",
+       "preis": "13,90",
+       "text_de": "Hühnerkeulen, in hausgemachtem Tandoori-Masala mariniert, mit hausgemachter Soße.",
+       "allergene": "G",
+       "text_en": "Chicken drumsticks marinated in homemade tandoori masala, served with homemade sauce."
+      },
+      {
+       "de": "Mixed Grill",
+       "preis": "15,90",
+       "text_de": "Eine Auswahl indischer Tandoor-Klassiker: Chicken Tikka, Chicken Seekh Kebab und Tandoori Chicken, mit traditionellen Gewürzen mariniert und im Tandoor gegrillt.",
+       "allergene": "C, G",
+       "text_en": "A selection of Indian tandoor favourites: chicken tikka, chicken seekh kebab and tandoori chicken, marinated in traditional spices and grilled in the tandoor."
+      }
+     ]
     }
    ]
   },
   {
-   "id": "salate",
-   "de": "Salate",
-   "en": "Salads",
-   "foto": "img/l4734.jpg",
-   "gerichte": [
-    {
-     "de": "Masala-Salat",
-     "preis": "7,50",
-     "text_de": "Frische Paradeiser, Gurke und rote Zwiebel, mit Erdnüssen bestreut und mit Zitronensaft, Chili, Koriander und hausgemachtem Masala abgeschmeckt.",
-     "allergene": "E",
-     "text_en": "Fresh tomatoes, cucumber and red onion, topped with peanuts and seasoned with lemon juice, chilli, coriander and homemade masala.",
-     "kost": "vegan"
-    },
-    {
-     "de": "Gemischter Salat",
-     "preis": "7,50",
-     "text_de": "Verschiedene Blattsalate mit Kirschtomaten, Gurken, Radieschen und frischen Kräutern, dazu ein leichtes Dressing nach Wahl.",
-     "allergene": "M",
-     "text_en": "Mixed leaf salad with cherry tomatoes, cucumber, radishes and fresh herbs, served with a light dressing of your choice.",
-     "kost": "vegan"
-    }
-   ]
-  },
-  {
-   "id": "tandoor",
-   "de": "Tandoor",
-   "en": "Tandoor Starters",
-   "foto": "img/r4585.jpg",
-   "gerichte": [
-    {
-     "de": "Paneer Tikka",
-     "preis": "11,90",
-     "text_de": "Hausgemachter indischer Frischkäse, in aromatischen Gewürzen mariniert und mit Paprika und Zwiebeln im Tandoor gegrillt. Dazu Minz-Koriander-Chutney.",
-     "allergene": "G",
-     "text_en": "Homemade Indian paneer marinated in aromatic spices and grilled in the tandoor with bell peppers and onions. Served with mint-coriander chutney.",
-     "kost": "veg"
-    },
-    {
-     "de": "Chicken Tikka",
-     "preis": "10,90",
-     "text_de": "Zarte Hühnerschenkelstücke, in hausgemachtem Tandoori-Masala mariniert und aromatisch gewürzt.",
-     "allergene": "G",
-     "text_en": "Tender chicken thigh pieces marinated in our homemade tandoori masala and seasoned with aromatic spices."
-    },
-    {
-     "de": "Chicken Seekh Kebab",
-     "preis": "8,90",
-     "text_de": "Saftiges Kebab aus würzigem Hühnerfaschiertem, gegrillt und mit Knoblauchsauce serviert.",
-     "allergene": "C",
-     "text_en": "Juicy kebab made from seasoned minced chicken, grilled and served with garlic sauce."
-    },
-    {
-     "de": "Tandoori Chicken",
-     "preis": "13,90",
-     "text_de": "Hühnerkeulen, in hausgemachtem Tandoori-Masala mariniert, mit hausgemachter Soße.",
-     "allergene": "G",
-     "text_en": "Chicken drumsticks marinated in homemade tandoori masala, served with homemade sauce."
-    },
-    {
-     "de": "Mixed Grill",
-     "preis": "15,90",
-     "text_de": "Eine Auswahl indischer Tandoor-Klassiker: Chicken Tikka, Chicken Seekh Kebab und Tandoori Chicken, mit traditionellen Gewürzen mariniert und im Tandoor gegrillt.",
-     "allergene": "C, G",
-     "text_en": "A selection of Indian tandoor favourites: chicken tikka, chicken seekh kebab and tandoori chicken, marinated in traditional spices and grilled in the tandoor."
-    }
-   ]
-  },
-  {
-   "id": "vegetarisch",
-   "de": "Vegetarisch",
-   "en": "Vegetarian",
-   "foto": "img/l4506.jpg",
-   "gerichte": [
-    {
-     "de": "Aloo Matar Paneer",
-     "preis": "17,90",
-     "text_de": "Indischer Frischkäse mit Erdäpfeln und Erbsen in einer aromatischen Tomatensauce. Mit Reis.",
-     "allergene": "G",
-     "kost": "veg",
-     "text_en": "Indian paneer cheese with potatoes and peas in an aromatic tomato sauce. With rice."
-    },
-    {
-     "de": "Palak Paneer",
-     "preis": "19,50",
-     "text_de": "Indischer Frischkäse mit Paradeisern und Zwiebeln in einer cremigen Spinatsauce, fein mit indischen Gewürzen abgeschmeckt. Mit Reis.",
-     "allergene": "G",
-     "kost": "veg",
-     "text_en": "Indian paneer cheese with tomatoes and onions in a creamy spinach sauce, delicately seasoned with Indian spices. With rice."
-    },
-    {
-     "de": "Paneer Makhani",
-     "preis": "19,50",
-     "text_de": "Im Tandoor gegrillter indischer Frischkäse in einer cremigen Tomaten-Butter-Sauce mit feiner Röstaromatik. Mit Reis.",
-     "allergene": "G, H",
-     "kost": "veg",
-     "text_en": "Tandoor-grilled Indian paneer in a creamy tomato-butter sauce with delicate roasted notes. With rice."
-    },
-    {
-     "de": "Malai Kofta",
-     "preis": "17,50",
-     "text_de": "Zarte Gemüsebällchen mit Frischkäse in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
-     "allergene": "A, G, H",
-     "kost": "veg",
-     "text_en": "Tender vegetable dumplings with paneer cheese in a creamy cashew-almond sauce. With rice."
-    },
-    {
-     "de": "Vegetarian Korma",
-     "preis": "18,90",
-     "text_de": "Gemüse und indischer Frischkäse, vereint in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
-     "allergene": "G, H",
-     "kost": "veg",
-     "text_en": "Vegetables and Indian paneer cheese combined in a creamy cashew-almond sauce. With rice."
-    },
-    {
-     "de": "Dal Makhani",
-     "preis": "17,90",
-     "text_de": "Rajma-Bohnen und schwarze Linsen, langsam über Nacht geschmort und mit Garam Masala und ausgewählten indischen Gewürzen verfeinert. Mit Reis.",
-     "allergene": "A, G",
-     "kost": "veg",
-     "text_en": "Rajma beans and black lentils slow-cooked overnight and finished with garam masala and selected Indian spices. With rice."
-    },
-    {
-     "de": "Palak Kofta",
-     "preis": "18,50",
-     "text_de": "Gemüsebällchen in einer aromatischen, samtigen Blattspinatsauce. Mit Reis.",
-     "allergene": "A, G, H",
-     "kost": "veg",
-     "text_en": "Vegetable dumplings in an aromatic, velvety leaf spinach sauce. With rice."
-    },
-    {
-     "de": "Veg Makhani",
-     "preis": "18,50",
-     "text_de": "Gemischtes Gemüse in einer cremigen Tomaten-Butter-Sauce mit feinen Röstaromen. Mit Reis.",
-     "allergene": "G, H",
-     "kost": "veg",
-     "text_en": "Mixed vegetables in a creamy tomato-butter sauce with delicate roasted notes. With rice."
-    }
-   ]
-  },
-  {
-   "id": "vegan",
-   "de": "Vegan",
-   "en": "Vegan",
-   "foto": "img/r4784.jpg",
-   "gerichte": [
-    {
-     "de": "Palak Aloo",
-     "preis": "16,90",
-     "text_de": "Zarte Erdäpfel in einem aromatischen veganen Spinat-Curry. Mit Reis.",
-     "kost": "vegan",
-     "text_en": "Tender potatoes in an aromatic vegan spinach curry. With rice."
-    },
-    {
-     "de": "Palak Tofu",
-     "preis": "17,90",
-     "text_de": "Tofu in einem aromatischen veganen Spinat-Curry. Mit Reis.",
-     "kost": "vegan",
-     "text_en": "Tofu in an aromatic vegan spinach curry. With rice."
-    },
-    {
-     "de": "Mixed Vegetables",
-     "preis": "17,50",
-     "text_de": "Verschiedenes Gemüse, schonend gegart und in einer aromatischen indischen Currysauce serviert. Mit Reis.",
-     "kost": "vegan",
-     "text_en": "A selection of vegetables gently cooked and served in an aromatic Indian curry sauce. With rice."
-    },
-    {
-     "de": "Dal Tarka",
-     "preis": "16,90",
-     "text_de": "Cremige Toor-Linsen, verfeinert mit einer aromatischen Tarka aus Garam Masala und indischen Gewürzen. Mit Reis.",
-     "kost": "vegan",
-     "text_en": "Creamy toor dal finished with an aromatic tarka of garam masala and Indian spices. With rice."
-    },
-    {
-     "de": "Aloo Wadiyan",
-     "preis": "17,50",
-     "text_de": "Würzig-scharfes Curry aus Erdäpfeln und sonnengetrockneten Urad-Dal-Nuggets. Mit Reis.",
-     "allergene": "A",
-     "scharf": 1,
-     "kost": "vegan",
-     "text_en": "A spicy potato curry with sun-dried urad dal nuggets. With rice."
-    },
-    {
-     "de": "Channa Masala",
-     "preis": "17,50",
-     "text_de": "Kichererbsen in einer würzigen Tomaten-Zwiebel-Sauce mit Ingwer, Knoblauch und aromatischen indischen Gewürzen. Mit Reis.",
-     "kost": "vegan",
-     "text_en": "Chickpeas simmered in a spiced tomato and onion sauce with ginger, garlic and aromatic Indian spices. With rice."
-    }
-   ]
-  },
-  {
-   "id": "huhn",
-   "de": "Huhn",
-   "en": "Chicken",
+   "id": "hauptspeisen",
+   "de": "Hauptspeisen",
+   "en": "Mains",
    "foto": "img/r5086.jpg",
-   "gerichte": [
+   "gruppen": [
     {
-     "de": "Chef’s Chicken Curry",
-     "preis": "19,50",
-     "text_de": "Aromatisches Hühnercurry mit ausgewählten indischen Gewürzen. Auf Wunsch als scharfes Vindaloo oder als Kashmiri-Chili-Variante (+1 €). Mit Reis.",
-     "hinweis_de": "scharf auf Wunsch",
-     "hinweis_en": "spicy on request",
-     "text_en": "Aromatic chicken curry with selected Indian spices. On request as spicy vindaloo or as a Kashmiri chilli version (+€1). With rice."
+     "de": "Vegetarisch",
+     "en": "Vegetarian",
+     "gerichte": [
+      {
+       "de": "Aloo Matar Paneer",
+       "preis": "17,90",
+       "text_de": "Indischer Frischkäse mit Erdäpfeln und Erbsen in einer aromatischen Tomatensauce. Mit Reis.",
+       "allergene": "G",
+       "kost": "veg",
+       "text_en": "Indian paneer cheese with potatoes and peas in an aromatic tomato sauce. With rice."
+      },
+      {
+       "de": "Palak Paneer",
+       "preis": "19,50",
+       "text_de": "Indischer Frischkäse mit Paradeisern und Zwiebeln in einer cremigen Spinatsauce, fein mit indischen Gewürzen abgeschmeckt. Mit Reis.",
+       "allergene": "G",
+       "kost": "veg",
+       "text_en": "Indian paneer cheese with tomatoes and onions in a creamy spinach sauce, delicately seasoned with Indian spices. With rice."
+      },
+      {
+       "de": "Paneer Makhani",
+       "preis": "19,50",
+       "text_de": "Im Tandoor gegrillter indischer Frischkäse in einer cremigen Tomaten-Butter-Sauce mit feiner Röstaromatik. Mit Reis.",
+       "allergene": "G, H",
+       "kost": "veg",
+       "text_en": "Tandoor-grilled Indian paneer in a creamy tomato-butter sauce with delicate roasted notes. With rice."
+      },
+      {
+       "de": "Malai Kofta",
+       "preis": "17,50",
+       "text_de": "Zarte Gemüsebällchen mit Frischkäse in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+       "allergene": "A, G, H",
+       "kost": "veg",
+       "text_en": "Tender vegetable dumplings with paneer cheese in a creamy cashew-almond sauce. With rice."
+      },
+      {
+       "de": "Vegetarian Korma",
+       "preis": "18,90",
+       "text_de": "Gemüse und indischer Frischkäse, vereint in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+       "allergene": "G, H",
+       "kost": "veg",
+       "text_en": "Vegetables and Indian paneer cheese combined in a creamy cashew-almond sauce. With rice."
+      },
+      {
+       "de": "Dal Makhani",
+       "preis": "17,90",
+       "text_de": "Rajma-Bohnen und schwarze Linsen, langsam über Nacht geschmort und mit Garam Masala und ausgewählten indischen Gewürzen verfeinert. Mit Reis.",
+       "allergene": "A, G",
+       "kost": "veg",
+       "text_en": "Rajma beans and black lentils slow-cooked overnight and finished with garam masala and selected Indian spices. With rice."
+      },
+      {
+       "de": "Palak Kofta",
+       "preis": "18,50",
+       "text_de": "Gemüsebällchen in einer aromatischen, samtigen Blattspinatsauce. Mit Reis.",
+       "allergene": "A, G, H",
+       "kost": "veg",
+       "text_en": "Vegetable dumplings in an aromatic, velvety leaf spinach sauce. With rice."
+      },
+      {
+       "de": "Veg Makhani",
+       "preis": "18,50",
+       "text_de": "Gemischtes Gemüse in einer cremigen Tomaten-Butter-Sauce mit feinen Röstaromen. Mit Reis.",
+       "allergene": "G, H",
+       "kost": "veg",
+       "text_en": "Mixed vegetables in a creamy tomato-butter sauce with delicate roasted notes. With rice."
+      }
+     ]
     },
     {
-     "de": "Butter Chicken",
-     "preis": "20,50",
-     "text_de": "Zarte Hühnerfiletstücke, im Tandoor gegrillt und in einer milden, cremigen Tomaten-Butter-Sauce serviert. Mit Reis.",
-     "allergene": "G, H",
-     "text_en": "Tender chicken pieces grilled in the tandoor and served in a mild, creamy tomato-butter sauce. With rice."
+     "de": "Vegan",
+     "en": "Vegan",
+     "gerichte": [
+      {
+       "de": "Palak Aloo",
+       "preis": "16,90",
+       "text_de": "Zarte Erdäpfel in einem aromatischen veganen Spinat-Curry. Mit Reis.",
+       "kost": "vegan",
+       "text_en": "Tender potatoes in an aromatic vegan spinach curry. With rice."
+      },
+      {
+       "de": "Palak Tofu",
+       "preis": "17,90",
+       "text_de": "Tofu in einem aromatischen veganen Spinat-Curry. Mit Reis.",
+       "kost": "vegan",
+       "text_en": "Tofu in an aromatic vegan spinach curry. With rice."
+      },
+      {
+       "de": "Mixed Vegetables",
+       "preis": "17,50",
+       "text_de": "Verschiedenes Gemüse, schonend gegart und in einer aromatischen indischen Currysauce serviert. Mit Reis.",
+       "kost": "vegan",
+       "text_en": "A selection of vegetables gently cooked and served in an aromatic Indian curry sauce. With rice."
+      },
+      {
+       "de": "Dal Tarka",
+       "preis": "16,90",
+       "text_de": "Cremige Toor-Linsen, verfeinert mit einer aromatischen Tarka aus Garam Masala und indischen Gewürzen. Mit Reis.",
+       "kost": "vegan",
+       "text_en": "Creamy toor dal finished with an aromatic tarka of garam masala and Indian spices. With rice."
+      },
+      {
+       "de": "Aloo Wadiyan",
+       "preis": "17,50",
+       "text_de": "Würzig-scharfes Curry aus Erdäpfeln und sonnengetrockneten Urad-Dal-Nuggets. Mit Reis.",
+       "allergene": "A",
+       "scharf": 1,
+       "kost": "vegan",
+       "text_en": "A spicy potato curry with sun-dried urad dal nuggets. With rice."
+      },
+      {
+       "de": "Channa Masala",
+       "preis": "17,50",
+       "text_de": "Kichererbsen in einer würzigen Tomaten-Zwiebel-Sauce mit Ingwer, Knoblauch und aromatischen indischen Gewürzen. Mit Reis.",
+       "kost": "vegan",
+       "text_en": "Chickpeas simmered in a spiced tomato and onion sauce with ginger, garlic and aromatic Indian spices. With rice."
+      }
+     ]
     },
     {
-     "de": "Chicken Tikka Masala",
-     "preis": "20,50",
-     "text_de": "Im Tandoor gegrillte Hühnerfiletstücke in einer würzig-aromatischen Tomatensauce mit Paprika und Knoblauch. Mit Reis.",
-     "allergene": "G, H",
-     "text_en": "Tandoor-grilled chicken pieces in a flavourful tomato sauce with paprika and garlic. With rice."
+     "de": "Huhn",
+     "en": "Chicken",
+     "gerichte": [
+      {
+       "de": "Chef’s Chicken Curry",
+       "preis": "19,50",
+       "text_de": "Aromatisches Hühnercurry mit ausgewählten indischen Gewürzen. Auf Wunsch als scharfes Vindaloo oder als Kashmiri-Chili-Variante (+1 €). Mit Reis.",
+       "hinweis_de": "scharf auf Wunsch",
+       "hinweis_en": "spicy on request",
+       "text_en": "Aromatic chicken curry with selected Indian spices. On request as spicy vindaloo or as a Kashmiri chilli version (+€1). With rice."
+      },
+      {
+       "de": "Butter Chicken",
+       "preis": "20,50",
+       "text_de": "Zarte Hühnerfiletstücke, im Tandoor gegrillt und in einer milden, cremigen Tomaten-Butter-Sauce serviert. Mit Reis.",
+       "allergene": "G, H",
+       "text_en": "Tender chicken pieces grilled in the tandoor and served in a mild, creamy tomato-butter sauce. With rice."
+      },
+      {
+       "de": "Chicken Tikka Masala",
+       "preis": "20,50",
+       "text_de": "Im Tandoor gegrillte Hühnerfiletstücke in einer würzig-aromatischen Tomatensauce mit Paprika und Knoblauch. Mit Reis.",
+       "allergene": "G, H",
+       "text_en": "Tandoor-grilled chicken pieces in a flavourful tomato sauce with paprika and garlic. With rice."
+      },
+      {
+       "de": "Chicken Korma",
+       "preis": "20,50",
+       "text_de": "Zartes Hühnerfleisch in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+       "allergene": "G, H",
+       "text_en": "Tender chicken in a creamy cashew-almond sauce. With rice."
+      }
+     ]
     },
     {
-     "de": "Chicken Korma",
-     "preis": "20,50",
-     "text_de": "Zartes Hühnerfleisch in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
-     "allergene": "G, H",
-     "text_en": "Tender chicken in a creamy cashew-almond sauce. With rice."
-    }
-   ]
-  },
-  {
-   "id": "fisch",
-   "de": "Fisch",
-   "en": "Fish & Seafood",
-   "foto": "img/r4696.jpg",
-   "gerichte": [
-    {
-     "de": "Prawns Korma",
-     "preis": "24,50",
-     "text_de": "Saftige Garnelen in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
-     "allergene": "D, G, H",
-     "text_en": "Juicy prawns in a creamy cashew-almond sauce. With rice."
+     "de": "Fisch",
+     "en": "Fish & Seafood",
+     "gerichte": [
+      {
+       "de": "Prawns Korma",
+       "preis": "24,50",
+       "text_de": "Saftige Garnelen in einer cremigen Cashew-Mandel-Sauce. Mit Reis.",
+       "allergene": "D, G, H",
+       "text_en": "Juicy prawns in a creamy cashew-almond sauce. With rice."
+      },
+      {
+       "de": "Fisch Goa · Lachsfilet",
+       "preis": "24,50",
+       "text_de": "Lachsfilet in einer Sauce aus Kokos, Cashewkernen und Mandeln. Mit Reis.",
+       "allergene": "D, G, H",
+       "text_en": "Salmon fillet in a sauce of coconut, cashews and almonds. With rice."
+      },
+      {
+       "de": "Karela Fish Curry",
+       "preis": "22,50",
+       "text_de": "Zartes Fischfilet in einem aromatischen Kokos-Curry mit Curryblättern und Senfsamen. Mit Reis.",
+       "allergene": "D",
+       "text_en": "Tender fish fillet in an aromatic coconut curry with curry leaves and mustard seeds. With rice."
+      }
+     ]
     },
     {
-     "de": "Fisch Goa · Lachsfilet",
-     "preis": "24,50",
-     "text_de": "Lachsfilet in einer Sauce aus Kokos, Cashewkernen und Mandeln. Mit Reis.",
-     "allergene": "D, G, H",
-     "text_en": "Salmon fillet in a sauce of coconut, cashews and almonds. With rice."
-    },
-    {
-     "de": "Karela Fish Curry",
-     "preis": "22,50",
-     "text_de": "Zartes Fischfilet in einem aromatischen Kokos-Curry mit Curryblättern und Senfsamen. Mit Reis.",
-     "allergene": "D",
-     "text_en": "Tender fish fillet in an aromatic coconut curry with curry leaves and mustard seeds. With rice."
-    }
-   ]
-  },
-  {
-   "id": "lamm",
-   "de": "Lamm",
-   "en": "Lamb",
-   "foto": "img/l5054.jpg",
-   "gerichte": [
-    {
-     "de": "Lal Maas",
-     "preis": "31,00",
-     "text_de": "Würzige Lammcurry-Spezialität aus Rajasthan, mit roten Mathania-Chilis und rauchigen Gewürznoten. Mit Reis.",
-     "allergene": "G",
-     "scharf": 1,
-     "text_en": "A spicy lamb curry from Rajasthan, featuring red Mathania chillies and smoky spice notes. With rice."
+     "de": "Lamm",
+     "en": "Lamb",
+     "gerichte": [
+      {
+       "de": "Lal Maas",
+       "preis": "31,00",
+       "text_de": "Würzige Lammcurry-Spezialität aus Rajasthan, mit roten Mathania-Chilis und rauchigen Gewürznoten. Mit Reis.",
+       "allergene": "G",
+       "scharf": 1,
+       "text_en": "A spicy lamb curry from Rajasthan, featuring red Mathania chillies and smoky spice notes. With rice."
+      }
+     ]
     }
    ]
   },
@@ -326,117 +326,121 @@
    "de": "Beilagen",
    "en": "Sides",
    "foto": "img/r4867.jpg",
-   "gerichte": [
+   "gruppen": [
     {
-     "de": "Naan",
-     "preis": "4,20",
-     "text_de": "Klassisches indisches Fladenbrot aus Weizenmehl.",
-     "allergene": "A, C, G",
-     "text_en": "Classic Indian flatbread made with wheat flour.",
-     "kost": "veg"
+     "de": "",
+     "en": "",
+     "gerichte": [
+      {
+       "de": "Naan",
+       "preis": "4,20",
+       "text_de": "Klassisches indisches Fladenbrot aus Weizenmehl.",
+       "allergene": "A, C, G",
+       "text_en": "Classic Indian flatbread made with wheat flour.",
+       "kost": "veg"
+      },
+      {
+       "de": "Garlic Naan",
+       "preis": "4,90",
+       "text_de": "Indisches Weizenfladenbrot, mit Knoblauch und Koriander verfeinert.",
+       "allergene": "A, C, G",
+       "text_en": "Indian wheat flatbread finished with garlic and coriander.",
+       "kost": "veg"
+      },
+      {
+       "de": "Truffle Naan",
+       "preis": "5,50",
+       "text_de": "Indisches Weizenfladenbrot, mit Trüffelbutter verfeinert.",
+       "allergene": "A, C, G",
+       "text_en": "Indian wheat flatbread finished with truffle butter.",
+       "kost": "veg"
+      },
+      {
+       "de": "Missi Roti",
+       "preis": "4,50",
+       "text_de": "Fladenbrot aus Weizen- und Kichererbsenmehl, traditionell mit Kreuzkümmel und Ajwain gewürzt.",
+       "allergene": "A",
+       "text_en": "Savoury flatbread made with wheat and chickpea flour, traditionally seasoned with cumin and ajwain.",
+       "kost": "veg"
+      },
+      {
+       "de": "Tandoori Roti",
+       "preis": "3,90",
+       "text_de": "Indisches Vollkornfladenbrot, im Tandoor gebacken, mit typischen Röstaromen.",
+       "allergene": "A",
+       "text_en": "Indian whole-wheat flatbread baked in the tandoor with characteristic toasted notes.",
+       "kost": "veg"
+      },
+      {
+       "de": "Basmati-Reis",
+       "preis": "4,50",
+       "text_de": "Duftender Basmati-Reis als klassische Beilage.",
+       "text_en": "Fragrant basmati rice, a classic accompaniment.",
+       "kost": "vegan"
+      },
+      {
+       "de": "Pulao-Reis",
+       "preis": "5,50",
+       "text_de": "Aromatischer Pulao-Reis mit Nüssen, Erbsen und Rosinen.",
+       "allergene": "H",
+       "text_en": "Fragrant pulao rice with nuts, peas and raisins.",
+       "kost": "vegan"
+      },
+      {
+       "de": "Raita",
+       "preis": "7,90",
+       "text_de": "Erfrischender Joghurt mit Gurken, Paradeisern und Chaat Masala.",
+       "allergene": "G",
+       "text_en": "Refreshing yoghurt with cucumber, tomatoes and chaat masala.",
+       "kost": "veg"
+      }
+     ]
     },
     {
-     "de": "Garlic Naan",
-     "preis": "4,90",
-     "text_de": "Indisches Weizenfladenbrot, mit Knoblauch und Koriander verfeinert.",
-     "allergene": "A, C, G",
-     "text_en": "Indian wheat flatbread finished with garlic and coriander.",
-     "kost": "veg"
-    },
-    {
-     "de": "Truffle Naan",
-     "preis": "5,50",
-     "text_de": "Indisches Weizenfladenbrot, mit Trüffelbutter verfeinert.",
-     "allergene": "A, C, G",
-     "text_en": "Indian wheat flatbread finished with truffle butter.",
-     "kost": "veg"
-    },
-    {
-     "de": "Missi Roti",
-     "preis": "4,50",
-     "text_de": "Fladenbrot aus Weizen- und Kichererbsenmehl, traditionell mit Kreuzkümmel und Ajwain gewürzt.",
-     "allergene": "A",
-     "text_en": "Savoury flatbread made with wheat and chickpea flour, traditionally seasoned with cumin and ajwain.",
-     "kost": "veg"
-    },
-    {
-     "de": "Tandoori Roti",
-     "preis": "3,90",
-     "text_de": "Indisches Vollkornfladenbrot, im Tandoor gebacken, mit typischen Röstaromen.",
-     "allergene": "A",
-     "text_en": "Indian whole-wheat flatbread baked in the tandoor with characteristic toasted notes.",
-     "kost": "veg"
-    },
-    {
-     "de": "Basmati-Reis",
-     "preis": "4,50",
-     "text_de": "Duftender Basmati-Reis als klassische Beilage.",
-     "text_en": "Fragrant basmati rice, a classic accompaniment.",
-     "kost": "vegan"
-    },
-    {
-     "de": "Pulao-Reis",
-     "preis": "5,50",
-     "text_de": "Aromatischer Pulao-Reis mit Nüssen, Erbsen und Rosinen.",
-     "allergene": "H",
-     "text_en": "Fragrant pulao rice with nuts, peas and raisins.",
-     "kost": "vegan"
-    },
-    {
-     "de": "Raita",
-     "preis": "7,90",
-     "text_de": "Erfrischender Joghurt mit Gurken, Paradeisern und Chaat Masala.",
-     "allergene": "G",
-     "text_en": "Refreshing yoghurt with cucumber, tomatoes and chaat masala.",
-     "kost": "veg"
-    }
-   ]
-  },
-  {
-   "id": "papadam",
-   "de": "Papadam & Chutneys",
-   "en": "Papadam, Chutneys & Pickles",
-   "foto": "img/4883.jpg",
-   "gerichte": [
-    {
-     "de": "Papadam (2 Stk.)",
-     "preis": "3,90",
-     "text_de": "Dünne, knusprige Linsenfladen, serviert mit einer Auswahl an Chutneys.",
-     "text_en": "Two thin, crispy lentil wafers served with a selection of chutneys.",
-     "kost": "veg"
-    },
-    {
-     "de": "Mix Papadam (für 3–4 Pers.)",
-     "preis": "7,90",
-     "text_de": "Verschiedene knusprige Papadam-Sorten, serviert mit verschiedenen Chutneys.",
-     "text_en": "A selection of crispy papadams in different flavours, served with assorted chutneys.",
-     "kost": "veg"
-    },
-    {
-     "de": "Mango-Chutney",
-     "preis": "3,50",
-     "kost": "vegan"
-    },
-    {
-     "de": "Tamarinden-Chutney",
-     "preis": "3,50",
-     "kost": "vegan"
-    },
-    {
-     "de": "Minz-Koriander-Chutney",
-     "preis": "3,50",
-     "kost": "vegan"
-    },
-    {
-     "de": "Minz-Joghurt-Chutney",
-     "preis": "3,50",
-     "allergene": "G",
-     "kost": "veg"
-    },
-    {
-     "de": "Mixed Pickle",
-     "preis": "3,50",
-     "kost": "vegan"
+     "de": "Papadam & Chutneys",
+     "en": "Papadam, Chutneys & Pickles",
+     "gerichte": [
+      {
+       "de": "Papadam (2 Stk.)",
+       "preis": "3,90",
+       "text_de": "Dünne, knusprige Linsenfladen, serviert mit einer Auswahl an Chutneys.",
+       "text_en": "Two thin, crispy lentil wafers served with a selection of chutneys.",
+       "kost": "veg"
+      },
+      {
+       "de": "Mix Papadam (für 3–4 Pers.)",
+       "preis": "7,90",
+       "text_de": "Verschiedene knusprige Papadam-Sorten, serviert mit verschiedenen Chutneys.",
+       "text_en": "A selection of crispy papadams in different flavours, served with assorted chutneys.",
+       "kost": "veg"
+      },
+      {
+       "de": "Mango-Chutney",
+       "preis": "3,50",
+       "kost": "vegan"
+      },
+      {
+       "de": "Tamarinden-Chutney",
+       "preis": "3,50",
+       "kost": "vegan"
+      },
+      {
+       "de": "Minz-Koriander-Chutney",
+       "preis": "3,50",
+       "kost": "vegan"
+      },
+      {
+       "de": "Minz-Joghurt-Chutney",
+       "preis": "3,50",
+       "allergene": "G",
+       "kost": "veg"
+      },
+      {
+       "de": "Mixed Pickle",
+       "preis": "3,50",
+       "kost": "vegan"
+      }
+     ]
     }
    ]
   },

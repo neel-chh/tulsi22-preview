@@ -51,42 +51,76 @@
 </nav>
 
 <main class="sk" id="top">
-  <div class="wrap">
-    <header class="sk-head">
+  <section class="sk-hero">
+    <div class="sk-hero-img"><img src="../img/4684.jpg" alt="Ein Gast schneidet ein Gericht mit essbarer Blüte an" fetchpriority="high"></div>
+    <div class="sk-hero-txt">
       <div class="dv dvin" aria-hidden="true"><i></i><span></span><i></i></div>
-      <h1 data-en="Menu">Speisekarte</h1>
+      <p class="lu-kw" data-en="Our menu">Unsere Speisekarte</p>
+      <h1 data-en="Indian cooking<br>with soul.">Indische Küche<br>mit Seele.</h1>
       <p class="lead" data-en="Order across the menu and share at the table. Allergens are listed with every dish.">Bestellen Sie quer durch die Karte und teilen Sie am Tisch. Die Allergene stehen bei jedem Gericht.</p>
-    </header>
-  </div>
-  <div class="sk-tabs" id="sk-tabs" role="tablist" aria-label="Kategorien"></div>
-  <div class="wrap">
-    <section class="sk-panel" id="sk-panel" role="tabpanel" tabindex="0" aria-live="polite">
-      <div class="sk-bg" id="sk-bg" aria-hidden="true"></div>
-      <div class="sk-in" id="sk-in"></div>
-    </section>
-    <noscript><p>Die Speisekarte braucht JavaScript. Gerne geben wir telefonisch Auskunft: <a href="tel:+4312080879">+43 1 2080879</a>.</p></noscript>
-    <section class="sk-legend" aria-labelledby="sk-lg-h">
-      <div>
-        <h2 id="sk-lg-h" data-en="Symbols">Zeichen</h2>
+      <div class="btns">
+        <a href="#karte" class="btn fill" data-en="View the menu">Zur Karte</a>
+        <a href="../index.html#reservieren" class="btn line"><span data-en="Book a table">Tisch reservieren</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sk-karte" id="karte">
+    <div class="sk-tabs" id="sk-tabs" role="tablist" aria-label="Kategorien"></div>
+    <div class="wrap">
+      <div class="sk-panel" id="sk-panel" role="tabpanel" tabindex="0" aria-live="polite">
+        <div class="sk-bg" id="sk-bg" aria-hidden="true"></div>
+        <div class="sk-in" id="sk-in"></div>
+      </div>
+      <noscript><p>Die Speisekarte braucht JavaScript. Gerne geben wir telefonisch Auskunft: <a href="tel:+4312080879">+43 1 2080879</a>.</p></noscript>
+      <div class="sk-legend">
         <ul class="sk-marks">
           <li><span class="sk-k">veg</span><span data-en="vegetarian">vegetarisch</span></li>
           <li><span class="sk-k">vegan</span><span data-en="vegan">vegan</span></li>
           <li><span class="sk-chili" data-n="1"></span><span data-en="spicy">scharf</span></li>
         </ul>
-      </div>
-      <div>
-        <h2 data-en="Allergens">Allergene</h2>
-        <ul class="sk-all" id="sk-all"></ul>
-      </div>
-    </section>
-    <div class="sk-cta">
-      <p class="lead" data-en="Found something you like?">Etwas gefunden, das Ihnen schmeckt?</p>
-      <div class="btns">
-        <a href="../index.html#reservieren" class="btn fill" data-en="Book a table">Tisch reservieren</a>
-        <a href="../index.html#mittag" class="btn line"><span data-en="Lunch menu">Mittagsmenü</span></a>
+        <ul class="sk-all" id="sk-all" aria-label="Allergene"></ul>
       </div>
     </div>
-  </div>
+  </section>
+
+  <section class="sk-more">
+    <div class="wrap">
+      <div class="sk-photos">
+        <img src="../img/g4461.jpg" alt="Gastraum mit dunkelblauer Sitzbank, gelben Stühlen und gedeckten Tischen" loading="lazy">
+        <img src="../img/4883.jpg" alt="Naan im Korb und Tikka auf dem Tisch" loading="lazy">
+        <img src="../img/v4897.jpg" alt="Eine Hand hebt die Glasglocke von einer Schale" loading="lazy">
+        <img src="../img/4487.jpg" alt="Leuchtschild „tulsi – Hidden Indian Kitchen“ über der Bar" loading="lazy">
+      </div>
+      <div class="sk-cta">
+        <h2 data-en="Found something you like?">Etwas gefunden, das Ihnen schmeckt?</h2>
+        <div class="btns">
+          <a href="../index.html#reservieren" class="btn fill" data-en="Book a table">Tisch reservieren</a>
+          <a href="../index.html#mittag" class="btn line"><span data-en="Lunch menu">Mittagsmenü</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec loc" id="standort" style="padding-top:0">
+    <div class="wrap">
+      <div class="loc-text">
+        <div class="dv dvin" aria-hidden="true"><i></i><span></span><i></i></div>
+        <h2 data-en="Right next to the U1<br>at Kaisermühlen.">Gleich neben der<br>U1 Kaisermühlen.</h2>
+        <p class="lead" data-en="Donau-City-Straße 13E, 1220 Vienna">Donau-City-Straße 13E, 1220 Wien</p>
+        <p class="hours" data-en="Daily, 11:30 am to 10 pm">Täglich 11:30 bis 22:00</p>
+        <div class="btns">
+          <a class="btn line" href="https://maps.app.goo.gl/gCQzkX7U6tPgutVn6" target="_blank" rel="noopener"><span data-en="Directions">Route planen</span></a>
+        </div>
+      </div>
+      <div class="map" id="map">
+        <div class="map-ph">
+          <p data-en="The map comes from Google Maps. It only loads after you click, so no data goes to Google before that.">Die Karte kommt von Google Maps. Sie lädt erst nach Ihrem Klick, vorher gehen keine Daten an Google.</p>
+          <button class="btn line" id="loadmap"><span data-en="Load map">Karte laden</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
