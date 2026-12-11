@@ -304,7 +304,8 @@ document.documentElement.classList.add('no-tr');
       el.hidden = false;
     };
     const ok = s => typeof s === 'string' && /^data\/mittag\/[\w.-]+$/.test(s);
-    fetch('data/mittag.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(m => {
+    /* Die GitHub-Pages-Vorschau hat keinen Admin-Bereich: dort gar nicht erst nachfragen (sonst 404 in der Konsole) */
+    (/\.github\.io$/.test(location.hostname) ? Promise.resolve(null) : fetch('data/mittag.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null)).then(m => {
       if (!m || !Array.isArray(m.pages)) return;
       const list = m.pages.filter(p => p && ok(p.src));
       const card = document.querySelector('.lu-card'), none = document.getElementById('lu-none'), pdf = document.getElementById('lu-pdf');
