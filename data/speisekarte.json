@@ -5,7 +5,7 @@
    "id": "vorspeisen",
    "de": "Vorspeisen",
    "en": "Starters",
-   "foto": "img/r4642.jpg",
+   "foto": "img/r4642.jpg", "foto_pos": "center 36%",
    "gruppen": [
     {
      "de": "",
@@ -121,7 +121,7 @@
    "id": "hauptspeisen",
    "de": "Hauptspeisen",
    "en": "Mains",
-   "foto": "img/r5086.jpg",
+   "foto": "img/t5072.jpg", "foto_pos": "center 38%",
    "gruppen": [
     {
      "de": "Vegetarisch",

@@ -19,6 +19,7 @@
   const fill = () => {
     const c = data.kategorien[cur];
     bg.style.backgroundImage = c.foto ? `url("../${c.foto}")` : 'none';
+    bg.style.backgroundPosition = c.foto_pos || 'center';
     const groups = c.gruppen || [{ gerichte: c.gerichte || [] }];
     inner.innerHTML = `<h2>${esc(t(c, 'name'))}</h2>` + (t(c, 'text') ? `<p class="sk-note">${esc(t(c, 'text'))}</p>` : '') +
       groups.map(g => (g.de ? `<h3 class="sk-g">${esc(t(g, 'name'))}${t(g, 'einheit') ? `<small>${esc(t(g, 'einheit'))}</small>` : ''}</h3>` : '') + `<ul class="sk-list">${g.gerichte.map(dish).join('')}</ul>`).join('');
